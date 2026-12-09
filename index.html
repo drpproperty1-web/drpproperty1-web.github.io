@@ -3,122 +3,4809 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>drpcom.co.in - Trust + Jobs Platform</title>
+<meta name="theme-color" content="#101827">
+<title>DRP - Global Platform</title>
+
 <style>
-*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif;-webkit-user-select:none !important;user-select:none !important;-webkit-touch-callout:none !important}
-body{background:#f0f2f5}
-img{pointer-events:none}
-.topbar{background:#1877f2;color:#fff;padding:12px 15px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:99}
-.logo{font-size:22px;font-weight:bold}
-.btn{width:100%;padding:13px;margin:7px 0;border:none;border-radius:8px;font-size:16px;font-weight:bold;cursor:pointer}
-.btn-blue{background:#1877f2;color:#fff}
-.btn-green{background:#42b72a;color:#fff}
-.btn-yellow{background:#ffcc00;color:#000}
-.btn-black{background:#000;color:#fff}
-.card{background:#fff;margin:10px;border-radius:12px;padding:15px;box-shadow:0 1px 5px #ccc}
-.card h3{color:#1877f2;margin-bottom:8px}
-.card p{font-size:14px;color:#444;line-height:1.6}
-input,select,textarea{width:100%;padding:12px;margin:6px 0 12px 0;border:1px solid #ccc;border-radius:8px;font-size:15px;-webkit-user-select:text !important;user-select:text !important}
-.price-box{display:flex;gap:8px;flex-wrap:wrap}
-.price{flex:1;min-width:110px;border:2px solid #1877f2;border-radius:10px;padding:10px;text-align:center}
-.footer{background:#000;color:#fff;text-align:center;padding:15px;font-size:12px;margin-top:15px}
-.footer a{color:#ffcc00;text-decoration:none}
-.share span{background:#eee;padding:7px 10px;border-radius:20px;font-size:12px;margin:2px;display:inline-block}
-.hide{display:none}
-.tabs{display:flex;gap:8px}
-.tabs button{flex:1;padding:11px;border:none;border-radius:8px;font-weight:bold;background:#eee;cursor:pointer}
-.tabs .active{background:#1877f2;color:#fff}
-.social a{padding:7px 12px;border-radius:20px;font-size:12px;text-decoration:none;font-weight:bold;display:inline-block;margin:2px}
+*{
+ margin:0;
+ padding:0;
+ box-sizing:border-box;
+}
+body{
+ font-family:Arial,sans-serif;
+ background:#f4f6fa;
+ color:#172033;
+}
+header{
+ background:#101827;
+ color:white;
+ padding:16px;
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+ flex-wrap:wrap;
+ gap:12px;
+}
+.logo{
+ font-size:27px;
+ font-weight:bold;
+ color:#e7bd63;
+}
+select,input,button{
+ padding:11px;
+ border-radius:7px;
+ border:1px solid #ddd;
+ font-size:15px;
+}
+button{
+ cursor:pointer;
+ background:#d6ad53;
+ color:#111;
+ border:none;
+ font-weight:bold;
+}
+nav{
+ background:#fff;
+ padding:12px;
+ display:flex;
+ gap:10px;
+ overflow-x:auto;
+ box-shadow:0 2px 5px #ddd;
+}
+nav a{
+ text-decoration:none;
+ color:#172033;
+ font-weight:bold;
+ white-space:nowrap;
+}
+.container{
+ padding:18px;
+ max-width:1200px;
+ margin:auto;
+}
+.hero{
+ background:#101827;
+ color:white;
+ padding:35px 20px;
+ border-radius:12px;
+ text-align:center;
+}
+.hero h1{
+ color:#e7bd63;
+ font-size:32px;
+ margin-bottom:12px;
+}
+.hero p{
+ line-height:1.7;
+}
+.searchbox{
+ margin-top:20px;
+ display:flex;
+ gap:8px;
+ justify-content:center;
+ flex-wrap:wrap;
+}
+.searchbox input{
+ width:min(100%,350px);
+}
+.grid{
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+ gap:15px;
+ margin-top:22px;
+}
+.card{
+ background:white;
+ padding:22px;
+ border-radius:12px;
+ box-shadow:0 2px 10px #00000010;
+}
+.card h3{
+ margin-bottom:10px;
+ color:#a47b25;
+}
+.card p{
+ line-height:1.6;
+}
+.section-title{
+ margin:30px 0 15px;
+}
+footer{
+ background:#101827;
+ color:white;
+ text-align:center;
+ padding:25px;
+ margin-top:35px;
+}
+@media(max-width:600px){
+ .hero h1{font-size:25px}
+ header{justify-content:center}
+}
 </style>
 </head>
-<body oncopy="return false" oncut="return false" onpaste="return false" oncontextmenu="return false" onselectstart="return false">
-<div class="topbar"><div class="logo">drpcom.co.in</div><div><select id="lang" style="width:auto;margin:0;padding:5px;border-radius:5px;border:none"><option>English</option><option>Hindi</option><option>Marathi</option><option>Telugu</option><option>Tamil</option><option>Urdu</option></select></div></div>
-<div id="page-home">
-<div class="card" style="text-align:center">
-<h1 style="color:#1877f2">Trust + Jobs Platform</h1>
-<p>Show Your Talent - Get Work - Sell Land - Become Celebrity<br>People Will Pay People - Platform Will Give Trust In Middle</p>
-<button class="btn btn-green" onclick="show('page-login')">Create New ID - FREE</button>
-<button class="btn btn-blue" onclick="show('page-login')">Login</button>
-<button class="btn btn-yellow" onclick="show('page-buy')">Buy ID - Starting 199</button>
+
+<body>
+
+<header>
+ <div class="logo">DRP GLOBAL</div>
+ <select id="langSelect">
+  <option value="hi">हिन्दी</option>
+  <option value="en">English</option>
+  <option value="ur">اردو</option>
+ </select>
+</header>
+
+<nav>
+ <a href="#home" data-drp="home">Home</a>
+ <a href="#jobs" data-drp="jobs">Jobs</a>
+ <a href="#business" data-drp="business">Business</a>
+ <a href="#education" data-drp="education">Education</a>
+ <a href="#login" data-drp="login">Login</a>
+</nav>
+
+<main class="container">
+
+<section class="hero" id="home">
+ <h1>Welcome to DRP</h1>
+ <p>One Global Platform for Jobs, Business, Education and Opportunities.</p>
+ <div class="searchbox">
+  <input type="search" id="mainSearch" placeholder="Search anything...">
+  <button onclick="drpSearch()">Search</button>
+ </div>
+ <p id="searchResult"></p>
+</section>
+
+<h2 class="section-title">Explore DRP</h2>
+
+<div class="grid">
+
+<div class="card" id="jobs">
+ <h3>Jobs</h3>
+ <p>Find employment opportunities around the world.</p>
 </div>
-<div class="card" style="background:#fff3cd;border:2px solid #ffcc00">
-<h3>Official Post - drpcom.co.in</h3>
-<p>Welcome! Here You Can Earn By Showing Talent, Doing Work, Selling Land. Only Verified Seller Can Sell.</p>
-<div class="share"><span>Like</span><span>Comment</span><span>Share</span><span>Save</span></div>
-<p style="font-size:12px;color:#888;margin-top:8px">Auto Share - Click To Open:</p>
-<div class="social"><a href="https://www.youtube.com" target="_blank" style="background:#ff0000;color:#fff">YouTube</a><a href="https://www.instagram.com" target="_blank" style="background:#E1306C;color:#fff">Instagram</a><a href="https://www.facebook.com" target="_blank" style="background:#1877f2;color:#fff">Facebook</a><a href="https://x.com" target="_blank" style="background:#000;color:#fff">X</a><a href="https://www.tiktok.com" target="_blank" style="background:#000;color:#fff">TikTok</a><a href="https://www.snapchat.com" target="_blank" style="background:#FFFC00;color:#000">Snapchat</a></div>
+
+<div class="card" id="business">
+ <h3>Business</h3>
+ <p>Connect businesses, companies and customers.</p>
 </div>
+
+<div class="card" id="education">
+ <h3>Education</h3>
+ <p>Discover learning and educational opportunities.</p>
+</div>
+
 <div class="card">
-<h3>ID Price</h3>
-<div class="price-box">
-<div class="price"><b>FREE</b><br>0<br><small>Only View</small></div>
-<div class="price"><b>NORMAL</b><br>199<br><small>Post + Sell</small></div>
-<div class="price"><b>BLUE TICK</b><br>999<br><small>Verified</small></div>
-<div class="price"><b>DIAMOND</b><br>99999<br><small>VIP</small></div>
+ <h3>AI Assistant</h3>
+ <p>Get intelligent assistance through DRP.</p>
 </div>
-<button class="btn btn-blue" onclick="show('page-buy')">Buy ID Now</button>
+
 </div>
-<div class="card">
-<h3>Feed - What People Are Selling?</h3>
-<p><b>Verified Seller - Kota</b><br>1000 Sq Yard Plot - 20 Lakh - Call Now</p>
-<div class="share"><span>Like</span><span>Comment</span><span>Share</span></div><br>
-<p><b>Verified Artist - Jaipur</b><br>Painting - 5000 - Follow 99 / Month</p>
-<div class="share"><span>Like</span><span>Comment</span><span>Share</span></div>
-</div>
-</div>
-<div id="page-login" class="hide">
-<div class="card">
-<div class="tabs"><button id="t1" class="active" onclick="tabL()">Login</button><button id="t2" onclick="tabC()">Create ID</button></div>
-<div id="loginBox" style="margin-top:12px"><h3>Login To Your Account</h3><input placeholder="Enter Mobile Number"><input type="password" placeholder="Enter Password"><button class="btn btn-blue">Login</button><p style="text-align:center;font-size:13px">Forgot Password? | Login With OTP</p></div>
-<div id="createBox" class="hide" style="margin-top:12px"><h3>Create New ID - FREE</h3><input placeholder="Enter Full Name"><input placeholder="Enter Mobile Number"><input placeholder="Enter City - Example Kota"><input type="password" placeholder="Create Password"><button class="btn btn-green">Create ID - FREE</button><p style="font-size:12px;text-align:center">By Creating ID You Accept Our Rules</p></div>
-</div>
-</div>
-<div id="page-buy" class="hide">
-<div class="card"><h3>Buy ID - Select Your Plan</h3><select><option>FREE - 0 - Only View</option><option>NORMAL - 199 - Post + Sell</option><option>BLUE TICK - 999 - Verified</option><option>DIAMOND - 99999 - VIP</option></select><input placeholder="Enter Your Name"><input placeholder="Enter Mobile Number"><button class="btn btn-yellow" onclick="show('page-pay')">Pay Now - Secure Payment</button><p style="font-size:12px;text-align:center">Payment By UPI | Card | Net Banking | Wallet</p></div>
-<div class="card"><h3>Why Buy Paid ID?</h3><p>1. You Can Post And Sell<br>2. Your Post Will Go To Top<br>3. Buyer Will Trust Verified ID<br>4. You Can Chat With Buyer Directly</p></div>
-</div>
-<div id="page-pay" class="hide">
-<div class="card" style="text-align:center;border:2px solid #42b72a"><h3>Secure Payment - ESCROW Protected</h3><p>Money Will First Go To Platform<br>After Delivery Seller Will Get Money<br>100 Percent Safe For Buyer And Seller</p><p style="font-size:28px;font-weight:bold;color:#1877f2">Amount: 199</p><button class="btn btn-green">Pay With UPI</button><button class="btn btn-blue">Pay With Card</button><button class="btn btn-black">Pay With Net Banking</button><p style="font-size:12px">Your Payment Is Protected By ESCROW System</p></div>
-</div>
-<div id="page-post" class="hide">
-<div class="card"><h3>Post Your Work - Sell Anything</h3><select><option>Select Category</option><option>Land / Plot</option><option>House / Shop</option><option>Art / Painting</option><option>Photo / Video</option><option>Work / Job</option></select><input placeholder="Enter Title - Example 1000 Sq Yard Plot"><textarea placeholder="Enter Full Details - Location, Size, Price"></textarea><input placeholder="Enter Price"><input placeholder="Enter Mobile Number"><button class="btn btn-green">Post Now - FREE For Paid ID</button><p style="font-size:12px;text-align:center">Your Post Will Auto Share To YouTube, Instagram, Facebook</p></div>
-</div>
-<div id="page-profile" class="hide">
-<div class="card" style="text-align:center"><div style="width:90px;height:90px;background:#1877f2;color:#fff;border-radius:50%;margin:0 auto;line-height:90px;font-size:40px">Y</div><h3 style="margin-top:10px">Your Name - Your City</h3><p>Verified Seller | Blue Tick ID<br>Followers: 0 | Following: 0 | Posts: 0</p><button class="btn btn-blue">Follow - 99 / Month</button><button class="btn btn-black">Chat Now</button><button class="btn btn-black" onclick="show('page-setting')">My ID Setting</button></div>
-<div class="card"><h3>My Earnings</h3><p>Total Earning: 0<br>Today Earning: 0<br>Pending Payment: 0</p><button class="btn btn-green">Withdraw Money</button></div>
-<div class="card"><h3>My Posts</h3><p>No Post Yet - Create Your First Post Now</p></div>
-</div>
-<div id="page-setting" class="hide"><div class="card"><h3>My ID Setting - Apni Pasand Se</h3><p>Ye Sirf Aapki ID Hai - Aap Khud Badal Sakte Ho - Koi Aur Nahi</p><input placeholder="Change Your Name"><textarea placeholder="Change Your Bio - Apne Baare Me Likho"></textarea><input placeholder="Change Your City"><input placeholder="Change Mobile Number"><input type="password" placeholder="Change Password - Naya Password"><select><option>Profile - Public - Sab Dekh Sakte Hai</option><option>Profile - Private - Sirf Follower Dekh Sakte Hai</option></select><select><option>Who Can Message Me - Sab</option><option>Who Can Message Me - Sirf Follower</option><option>Who Can Message Me - Koi Nahi</option></select><select><option>Notification - ON</option><option>Notification - OFF</option></select><select><option>My Post - Sab Dekh Sakte Hai</option><option>My Post - Sirf Follower</option></select><button class="btn btn-green">Save My Setting</button><button class="btn btn-blue">Change Profile Photo</button><button class="btn btn-black">My Followers Setting</button><button class="btn btn-black">Block / Unblock List</button><p style="font-size:12px;color:#555">Aapki Setting - Aapki Marzi - Owner Bhi Nahi Badlega - Sirf Aap Badloge!</p></div></div>
-<div id="page-kala" class="hide">
-<div class="card"><h3>Show Talent - Get Work</h3><p>Are You Artist? Singer? Painter? Dancer? Video Creator?<br>Upload Your Talent Here - People Will Follow You - You Will Earn Every Month.</p><button class="btn btn-blue">Upload Talent Video</button><button class="btn btn-green">Upload Photo / Painting</button></div>
-<div class="card"><h3>Top Talent Today</h3><p><b>Top Artist - Jaipur</b> - Painting Artist - Followers 8500<br>Price: 5000 Per Painting - Follow: 99 / Month</p><button class="btn btn-yellow">Follow Now</button><br><br><p><b>Top Singer - Delhi</b> - Singer - Followers 12000<br>Price: 2000 Per Song - Follow: 149 / Month</p><button class="btn btn-yellow">Follow Now</button></div>
-</div>
-<div id="page-celebrity" class="hide">
-<div class="card" style="text-align:center;background:#fff3cd;border:2px solid #ffcc00"><h3>Become Celebrity</h3><p>Buy Celebrity Plan - Your Name Will Go To Top<br>Everyone Will See You First - You Will Get More Followers And More Work.</p><p style="font-size:24px;font-weight:bold">Celebrity Plan: 9999 / Year</p><button class="btn btn-black">Become Celebrity Now</button></div>
-<div class="card"><h3>Top Celebrity</h3><p>1. Top Star - 50000 Followers - Kota<br>2. Top Star - 45000 Followers - Jaipur<br>3. Top Star - 40000 Followers - Delhi</p></div>
-</div>
-<div id="page-owner" class="hide">
-<div class="card" style="text-align:center"><h3>Owner Panel - Admin Only</h3><p>Total Users: 0<br>Total Posts Today: 0<br>Total Earning Today: 0</p><input id="oid" placeholder="Enter Owner ID"><input id="opass" type="password" placeholder="Enter Owner Password"><button class="btn btn-black" onclick="ownerLogin()">Owner Login</button><p id="omsg" style="color:red;font-weight:bold"></p></div>
-<div id="ownerPanel" class="hide"><div class="card"><h3>Owner Control</h3><p>1. Approve New Seller<br>2. Block Fake ID<br>3. Check Payment - ESCROW<br>4. Send Notice To All Users</p><button class="btn btn-blue">Open Control Panel</button></div></div>
-</div>
-<div id="page-help" class="hide">
-<div class="card"><h3>Help - How It Works?</h3><p><b>1. How To Buy ID?</b><br>Go To Buy ID - Select Plan - Pay - Your ID Will Activate.</p><p><b>2. How To Sell?</b><br>Go To Post - Add Details - Buyer Will Contact You.</p><p><b>3. How To Get Money?</b><br>Buyer Pays To Platform First - After Delivery Platform Sends Money To You.</p><p><b>4. What Is ESCROW?</b><br>ESCROW Means Safe Payment - Money Is Safe In Middle Till Deal Is Complete.</p></div>
-<div class="card"><h3>Contact Support</h3><input placeholder="Enter Your Problem"><button class="btn btn-green">Send Message To Support</button></div>
-</div>
-<div class="card" style="position:sticky;bottom:0;text-align:center">
-<div class="tabs"><button onclick="show('page-home')">Home</button><button onclick="show('page-post')">Post</button><button onclick="show('page-kala')">Talent / Work</button><button onclick="show('page-celebrity')">Celebrity</button><button onclick="show('page-profile')">Profile</button><button onclick="show('page-setting')">Setting</button></div>
-<div style="display:flex;gap:8px;margin-top:8px"><button class="btn btn-blue" style="flex:1" onclick="show('page-buy')">Buy ID</button><button class="btn btn-green" style="flex:1" onclick="show('page-help')">Help</button><button class="btn btn-black" style="flex:1" onclick="show('page-owner')">Owner</button></div>
-</div>
-<div class="footer"><p>Trust System - ESCROW - Money First To Platform - Then To Seller<br>People Will Pay - You Will Take - Keep Your Share - Give Rest To Them<br>ID - 100 Percent Yours | Celebrity / Talent - 30 Percent Yours | Land - 2 Percent Yours | Work - 10 Percent Yours<br>Platform Information Only - We Are Not Responsible For Deal<br>Legal Team - <a href="#">Lineslegal.com</a><br>2026 drpcom.co.in - All Rights Reserved</p></div>
+
+</main>
+
+<footer>
+ <p>© 2026 DRP GLOBAL PLATFORM</p>
+ <p>Connecting People, Business and Opportunities</p>
+</footer>
+
 <script>
-document.addEventListener('copy',function(e){e.preventDefault();return false});
-document.addEventListener('cut',function(e){e.preventDefault();return false});
-document.addEventListener('contextmenu',function(e){e.preventDefault();return false});
-document.addEventListener('keydown',function(e){if((e.ctrlKey||e.metaKey)&&(e.keyCode==67||e.keyCode==88||e.keyCode==65||e.keyCode==85||e.keyCode==83)){e.preventDefault();return false}});
-function show(id){var pages=['page-home','page-login','page-buy','page-pay','page-post','page-profile','page-setting','page-kala','page-celebrity','page-owner','page-help'];for(var i=0;i<pages.length;i++){var el=document.getElementById(pages[i]); if(el) el.classList.add('hide');}document.getElementById(id).classList.remove('hide');window.scrollTo(0,0);}
-function tabL(){document.getElementById('loginBox').classList.remove('hide');document.getElementById('createBox').classList.add('hide');document.getElementById('t1').classList.add('active');document.getElementById('t2').classList.remove('active');}
-function tabC(){document.getElementById('createBox').classList.remove('hide');document.getElementById('loginBox').classList.add('hide');document.getElementById('t2').classList.add('active');document.getElementById('t1').classList.remove('active');}
-function ownerLogin(){var a=document.getElementById('oid').value;var b=document.getElementById('opass').value;if(a=='bs' && b=='Drp4147com'){document.getElementById('ownerPanel').classList.remove('hide');document.getElementById('omsg').innerHTML='Login Success - Welcome Owner!';}else{document.getElementById('omsg').innerHTML='Wrong ID / Password!';}}
+
+const DRP_TEXT = {
+hi:{
+home:"होम",jobs:"नौकरियाँ",
+login:"लॉगिन",business:"व्यापार",
+education:"शिक्षा"
+},
+en:{
+home:"Home",jobs:"Jobs",
+login:"Login",business:"Business",
+education:"Education"
+},
+ur:{
+home:"صفحہ اول",jobs:"ملازمتیں",
+login:"لاگ ان",business:"کاروبار",
+education:"تعلیم"
+}
+};
+
+function drpText(key){
+let lang=langSelect.value;
+return DRP_TEXT[lang]?.[key]
+|| DRP_TEXT.en[key] || key;
+}
+
+function applyDRPLanguage(){
+document.querySelectorAll("[data-drp]").forEach(el=>{
+let key=el.getAttribute("data-drp");
+el.textContent=drpText(key);
+});
+}
+
+document.getElementById("langSelect")
+.addEventListener("change",applyDRPLanguage);
+
+function drpSearch(){
+let value=document.getElementById("mainSearch").value.trim();
+document.getElementById("searchResult").textContent=
+value ? "Searching for: "+value : "Please enter a search term.";
+}
+
+applyDRPLanguage();
+<!-- DRP PART 2 START -->
+
+<style>
+.drp-auth{
+ background:white;
+ padding:22px;
+ border-radius:12px;
+ margin-top:25px;
+ box-shadow:0 2px 10px #0001;
+}
+.drp-auth input{
+ width:100%;
+ margin:7px 0;
+}
+.drp-auth button{
+ margin-top:10px;
+ width:100%;
+}
+.drp-dashboard{
+ display:none;
+ margin-top:20px;
+ padding:20px;
+ background:white;
+ border-radius:12px;
+}
+.drp-dashboard h2{
+ color:#a47b25;
+ margin-bottom:15px;
+}
+.drp-profile{
+ background:#f4f6fa;
+ padding:15px;
+ border-radius:10px;
+ margin-top:15px;
+}
+</style>
+
+<section class="container" id="login">
+
+<div class="drp-auth" id="drpAuth">
+
+<h2>DRP Account Login</h2>
+
+<input id="drpName"
+type="text"
+placeholder="Full Name">
+
+<input id="drpEmail"
+type="email"
+placeholder="Email Address">
+
+<input id="drpPassword"
+type="password"
+placeholder="Create Password">
+
+<button onclick="drpRegister()">
+Create Account
+</button>
+
+<hr style="margin:20px 0">
+
+<h3>Already Registered?</h3>
+
+<input id="drpLoginEmail"
+type="email"
+placeholder="Email Address">
+
+<input id="drpLoginPassword"
+type="password"
+placeholder="Password">
+
+<button onclick="drpLogin()">
+Login
+</button>
+
+<p id="drpMessage" style="margin-top:15px"></p>
+
+</div>
+
+<div class="drp-dashboard" id="drpDashboard">
+
+<h2>Welcome to DRP!</h2>
+
+<div class="drp-profile">
+<h3>User Profile</h3>
+<p id="drpUserName"></p>
+<p id="drpUserEmail"></p>
+</div>
+
+<button onclick="drpLogout()">
+Logout
+</button>
+
+</div>
+
+</section>
+
+<script>
+
+function drpGetUsers(){
+try{
+return JSON.parse(
+localStorage.getItem("drp_users") || "[]"
+);
+}catch(e){
+return [];
+}
+
+}
+
+function drpRegister(){
+
+let name=document.getElementById("drpName").value.trim();
+let email=document.getElementById("drpEmail").value.trim().toLowerCase();
+let password=document.getElementById("drpPassword").value;
+
+let msg=document.getElementById("drpMessage");
+
+if(!name || !email || !password){
+msg.textContent="Please fill all fields.";
+return;
+}
+
+if(password.length<8){
+msg.textContent="Password must be at least 8 characters.";
+return;
+}
+
+let users=drpGetUsers();
+
+if(users.some(u=>u.email===email)){
+msg.textContent="Account already exists.";
+return;
+}
+
+users.push({
+name:name,
+email:email,
+password:password
+});
+
+localStorage.setItem("drp_users",JSON.stringify(users));
+
+msg.textContent="Account created successfully. Please login.";
+
+}
+
+function drpLogin(){
+
+let email=document.getElementById("drpLoginEmail").value.trim().toLowerCase();
+let password=document.getElementById("drpLoginPassword").value;
+
+let users=drpGetUsers();
+
+let user=users.find(u=>
+u.email===email && u.password===password
+);
+
+if(!user){
+document.getElementById("drpMessage").textContent=
+"Invalid email or password.";
+return;
+}
+
+sessionStorage.setItem("drp_current_user",JSON.stringify({
+name:user.name,
+email:user.email
+}));
+
+drpShowDashboard(user);
+
+}
+
+function drpShowDashboard(user){
+
+document.getElementById("drpAuth").style.display="none";
+document.getElementById("drpDashboard").style.display="block";
+
+document.getElementById("drpUserName").textContent=
+"Name: "+user.name;
+
+document.getElementById("drpUserEmail").textContent=
+"Email: "+user.email;
+
+}
+
+function drpLogout(){
+
+sessionStorage.removeItem("drp_current_user");
+
+document.getElementById("drpDashboard").style.display="none";
+document.getElementById("drpAuth").style.display="block";
+
+}
+
+(function(){
+
+let saved=sessionStorage.getItem("drp_current_user");
+
+if(saved){
+try{
+drpShowDashboard(JSON.parse(saved));
+}catch(e){
+sessionStorage.removeItem("drp_current_user");
+}
+}
+
+})();
+
 </script>
+
+<!-- DRP PART 2 END -->
+  <!-- DRP PART 3 START -->
+
+<style>
+.drp-jobs{
+ margin-top:25px;
+}
+.drp-job-box{
+ background:white;
+ padding:20px;
+ border-radius:12px;
+ margin-bottom:18px;
+ box-shadow:0 2px 10px #0001;
+}
+.drp-job-box h2{
+ color:#a47b25;
+ margin-bottom:15px;
+}
+.drp-job-box input,
+.drp-job-box select,
+.drp-job-box textarea{
+ width:100%;
+ margin:7px 0;
+}
+.drp-job-box textarea{
+ padding:12px;
+ border:1px solid #ddd;
+ border-radius:7px;
+ min-height:90px;
+}
+.drp-job-card{
+ background:#f4f6fa;
+ padding:15px;
+ border-radius:10px;
+ margin-top:12px;
+}
+.drp-job-card h3{
+ color:#a47b25;
+ margin-bottom:8px;
+}
+.drp-job-card p{
+ margin:6px 0;
+}
+.drp-job-card button{
+ margin-top:10px;
+}
+</style>
+
+<section class="container drp-jobs" id="drpGlobalJobs">
+
+<div class="drp-job-box">
+
+<h2>🌍 DRP Global Jobs</h2>
+
+<input
+type="search"
+id="drpJobSearch"
+placeholder="Search job, company or location..."
+oninput="drpDisplayJobs()">
+
+<select id="drpJobCategory" onchange="drpDisplayJobs()">
+<option value="">All Categories</option>
+<option value="IT">IT & Technology</option>
+<option value="Construction">Construction</option>
+<option value="Education">Education</option>
+<option value="Healthcare">Healthcare</option>
+<option value="Business">Business</option>
+<option value="Other">Other</option>
+</select>
+
+<div id="drpJobResults"></div>
+
+</div>
+
+<div class="drp-job-box">
+
+<h2>🏢 Company Job Posting</h2>
+
+<input id="drpCompanyName"
+placeholder="Company Name">
+
+<input id="drpJobTitle"
+placeholder="Job Title">
+
+<select id="drpPostCategory">
+<option value="IT">IT & Technology</option>
+<option value="Construction">Construction</option>
+<option value="Education">Education</option>
+<option value="Healthcare">Healthcare</option>
+<option value="Business">Business</option>
+<option value="Other">Other</option>
+</select>
+
+<input id="drpJobLocation"
+placeholder="City / Country">
+
+<input id="drpJobSalary"
+placeholder="Salary / Payment">
+
+<select id="drpJobType">
+<option value="Full Time">Full Time</option>
+<option value="Part Time">Part Time</option>
+<option value="Remote">Remote</option>
+<option value="Contract">Contract</option>
+</select>
+
+<textarea
+id="drpJobDescription"
+placeholder="Job Description and Requirements">
+</textarea>
+
+<button onclick="drpPostJob()">
+Publish Job
+</button>
+
+<p id="drpJobMessage"></p>
+
+</div>
+
+<div class="drp-job-box">
+
+<h2>📋 My Job Applications</h2>
+<div id="drpMyApplications">
+Login to view your applications.
+</div>
+
+</div>
+
+</section>
+
+<script>
+
+function drpGetJobs(){
+try{
+return JSON.parse(
+localStorage.getItem("drp_jobs") || "[]"
+);
+}catch(e){
+return [];
+}
+}
+
+function drpGetCurrentUser(){
+try{
+return JSON.parse(
+sessionStorage.getItem("drp_current_user") || "null"
+);
+}catch(e){
+return null;
+}
+}
+
+function drpPostJob(){
+
+let company=document.getElementById("drpCompanyName").value.trim();
+let title=document.getElementById("drpJobTitle").value.trim();
+let category=document.getElementById("drpPostCategory").value;
+let location=document.getElementById("drpJobLocation").value.trim();
+let salary=document.getElementById("drpJobSalary").value.trim();
+let type=document.getElementById("drpJobType").value;
+let description=document.getElementById("drpJobDescription").value.trim();
+
+let message=document.getElementById("drpJobMessage");
+
+let user=drpGetCurrentUser();
+
+if(!user){
+message.textContent="Please login before posting a job.";
+return;
+}
+
+if(!company || !title || !location || !description){
+message.textContent="Please complete all required fields.";
+return;
+}
+
+let jobs=drpGetJobs();
+
+jobs.unshift({
+id:Date.now(),
+company:company,
+title:title,
+category:category,
+location:location,
+salary:salary,
+type:type,
+description:description,
+postedBy:user.email,
+date:new Date().toLocaleDateString()
+});
+
+localStorage.setItem("drp_jobs",JSON.stringify(jobs));
+
+message.textContent="Job published successfully!";
+
+document.getElementById("drpCompanyName").value="";
+document.getElementById("drpJobTitle").value="";
+document.getElementById("drpJobLocation").value="";
+document.getElementById("drpJobSalary").value="";
+document.getElementById("drpJobDescription").value="";
+
+drpDisplayJobs();
+
+}
+
+function drpDisplayJobs(){
+
+let jobs=drpGetJobs();
+
+let search=document.getElementById("drpJobSearch").value.toLowerCase();
+
+let category=document.getElementById("drpJobCategory").value;
+
+let results=document.getElementById("drpJobResults");
+
+let filtered=jobs.filter(job=>{
+
+let matchText=(
+job.title+" "+job.company+" "+job.location
+).toLowerCase().includes(search);
+
+let matchCategory=!category || job.category===category;
+
+return matchText && matchCategory;
+
+});
+
+results.innerHTML="";
+
+if(filtered.length===0){
+results.textContent="No jobs found. Check again later.";
+return;
+}
+
+filtered.forEach(job=>{
+
+let card=document.createElement("div");
+card.className="drp-job-card";
+
+let title=document.createElement("h3");
+title.textContent=job.title;
+
+let company=document.createElement("p");
+company.textContent="Company: "+job.company;
+
+let location=document.createElement("p");
+location.textContent="Location: "+job.location;
+
+let salary=document.createElement("p");
+salary.textContent="Salary: "+(job.salary || "Not specified");
+
+let type=document.createElement("p");
+type.textContent="Job Type: "+job.type;
+
+let description=document.createElement("p");
+description.textContent=job.description;
+
+let apply=document.createElement("button");
+apply.textContent="Apply for Job";
+apply.onclick=function(){
+drpApplyJob(job.id);
+};
+
+card.append(
+title,company,location,salary,type,description,apply
+);
+
+results.appendChild(card);
+
+});
+
+}
+
+function drpApplyJob(jobId){
+
+let user=drpGetCurrentUser();
+
+if(!user){
+alert("Please login before applying.");
+return;
+}
+
+let applications=[];
+
+try{
+applications=JSON.parse(
+localStorage.getItem("drp_applications") || "[]"
+);
+}catch(e){}
+
+let exists=applications.some(app=>
+app.jobId===jobId && app.email===user.email
+);
+
+if(exists){
+alert("You have already applied for this job.");
+return;
+}
+
+applications.push({
+jobId:jobId,
+email:user.email,
+date:new Date().toLocaleDateString()
+});
+
+localStorage.setItem(
+"drp_applications",
+JSON.stringify(applications)
+);
+
+alert("Application submitted successfully!");
+
+drpDisplayApplications();
+
+}
+
+function drpDisplayApplications(){
+
+let user=drpGetCurrentUser();
+
+let box=document.getElementById("drpMyApplications");
+
+if(!user){
+box.textContent="Login to view your applications.";
+return;
+}
+
+let applications=[];
+
+try{
+applications=JSON.parse(
+localStorage.getItem("drp_applications") || "[]"
+);
+}catch(e){}
+
+let myApps=applications.filter(app=>
+app.email===user.email
+);
+
+box.innerHTML="";
+
+if(myApps.length===0){
+box.textContent="No applications submitted yet.";
+return;
+}
+
+let jobs=drpGetJobs();
+
+myApps.forEach(app=>{
+
+let job=jobs.find(j=>j.id===app.jobId);
+
+let p=document.createElement("p");
+p.textContent=job
+? job.title+" - "+job.company
+: "Job no longer available";
+
+box.appendChild(p);
+
+});
+
+}
+
+drpDisplayJobs();
+drpDisplayApplications();
+
+</script>
+
+<!-- DRP PART 3 END -->
+  <!-- ============================= -->
+<!-- DRP PART 4 START -->
+<!-- BUSINESS REGISTRATION -->
+<!-- ============================= -->
+
+<style>
+.drp-business {
+  padding: 20px;
+  max-width: 1100px;
+  margin: auto;
+  color: #222;
+}
+
+.drp-business h2 {
+  text-align: center;
+  color: #1877f2;
+  margin-bottom: 15px;
+}
+
+.drp-business-card {
+  background: white;
+  border-radius: 14px;
+  padding: 18px;
+  margin: 15px 0;
+  box-shadow: 0 3px 15px #00000012;
+}
+
+.drp-business input,
+.drp-business select,
+.drp-business textarea {
+  width: 100%;
+  padding: 13px;
+  margin: 7px 0;
+  border: 1px solid #ddd;
+  border-radius: 9px;
+  box-sizing: border-box;
+  font-size: 15px;
+}
+
+.drp-business button {
+  background: #1877f2;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 9px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.drp-business-list {
+  display: grid;
+  grid-template-columns:
+  repeat(auto-fit,minmax(230px,1fr));
+  gap: 15px;
+}
+
+.drp-company {
+  background: white;
+  border: 1px solid #eee;
+  border-radius: 12px;
+  padding: 15px;
+}
+
+.drp-company h3 {
+  color: #1877f2;
+}
+
+@media(max-width:600px) {
+  .drp-business {
+    padding: 10px;
+  }
+}
+</style>
+
+<section class="drp-business" id="drpBusiness">
+
+<h2>DRP Business Network</h2>
+
+<p style="text-align:center">
+Register Your Business | Grow Worldwide
+</p>
+
+<div class="drp-business-card">
+
+<h3>Register Your Business</h3>
+
+<form id="drpBusinessForm">
+
+<input id="drpBizName"
+placeholder="Business / Company Name"
+required>
+
+<input id="drpBizOwner"
+placeholder="Owner Name"
+required>
+
+<select id="drpBizCategory" required>
+<option value="">Select Business Category</option>
+<option>Shopping & Retail</option>
+<option>Real Estate</option>
+<option>Construction</option>
+<option>Food & Restaurant</option>
+<option>Technology & IT</option>
+<option>Education</option>
+<option>Healthcare</option>
+<option>Agriculture</option>
+<option>Manufacturing</option>
+<option>Other</option>
+</select>
+
+<input id="drpBizCountry"
+placeholder="Country"
+required>
+
+<input id="drpBizCity"
+placeholder="City"
+required>
+
+<input id="drpBizPhone"
+type="tel"
+placeholder="Business Contact Number"
+required>
+
+<input id="drpBizWebsite"
+type="url"
+placeholder="Website URL (Optional)">
+
+<textarea id="drpBizAbout"
+placeholder="Describe Your Business"
+rows="4"></textarea>
+
+<button type="submit">
+Register Business
+</button>
+
+</form>
+</div>
+
+<div class="drp-business-card">
+
+<h3>Discover Businesses</h3>
+
+<input
+id="drpBizSearch"
+placeholder="Search Business, Category or City"
+oninput="drpSearchBusinesses()">
+
+<div class="drp-business-list"
+id="drpBusinessList">
+
+<p>No businesses registered yet.</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- DRP PART 4 CONTINUES -->
+  <!-- ============================= -->
+<!-- DRP PART 4.2 START -->
+<!-- BUSINESS WORKING SYSTEM -->
+<!-- ============================= -->
+
+<script>
+
+let drpBusinesses = JSON.parse(
+  localStorage.getItem("drpBusinesses") || "[]"
+);
+
+// SAVE BUSINESS
+document.getElementById("drpBusinessForm")
+.addEventListener("submit", function(e) {
+
+  e.preventDefault();
+
+  const business = {
+    id: Date.now(),
+    name: document.getElementById("drpBizName").value.trim(),
+    owner: document.getElementById("drpBizOwner").value.trim(),
+    category: document.getElementById("drpBizCategory").value,
+    country: document.getElementById("drpBizCountry").value.trim(),
+    city: document.getElementById("drpBizCity").value.trim(),
+    phone: document.getElementById("drpBizPhone").value.trim(),
+    website: document.getElementById("drpBizWebsite").value.trim(),
+    about: document.getElementById("drpBizAbout").value.trim(),
+    date: new Date().toISOString()
+  };
+
+  drpBusinesses.push(business);
+
+  localStorage.setItem(
+    "drpBusinesses",
+    JSON.stringify(drpBusinesses)
+  );
+
+  this.reset();
+
+  drpDisplayBusinesses();
+
+  alert("Business Registered Successfully!");
+
+});
+
+// DISPLAY BUSINESSES
+function drpDisplayBusinesses(list = drpBusinesses) {
+
+  const container = document.getElementById(
+    "drpBusinessList"
+  );
+
+  container.replaceChildren();
+
+  if (list.length === 0) {
+    const empty = document.createElement("p");
+    empty.textContent = "No Businesses Found.";
+    container.appendChild(empty);
+    return;
+  }
+
+  list.forEach(function(biz) {
+
+    const card = document.createElement("div");
+    card.className = "drp-company";
+
+    const title = document.createElement("h3");
+    title.textContent = biz.name;
+
+    const category = document.createElement("p");
+    category.textContent = "Category: " + biz.category;
+
+    const location = document.createElement("p");
+    location.textContent = "Location: " + biz.city + ", " + biz.country;
+
+    const about = document.createElement("p");
+    about.textContent = biz.about || "Business Information";
+
+    const phone = document.createElement("p");
+    phone.textContent = "Contact: " + biz.phone;
+
+    card.append(
+      title,
+      category,
+      location,
+      about,
+      phone
+    );
+
+    if (biz.website) {
+      const link = document.createElement("a");
+      link.textContent = "Visit Website";
+      link.href = biz.website;
+      link.target = "_blank";
+      link.rel = "noopener noreferrer";
+      card.appendChild(link);
+    }
+
+    container.appendChild(card);
+
+  });
+
+}
+
+// SEARCH BUSINESSES
+function drpSearchBusinesses() {
+
+  const search = document.getElementById(
+    "drpBizSearch"
+  ).value.toLowerCase().trim();
+
+  const filtered = drpBusinesses.filter(function(biz) {
+
+    return (
+      biz.name.toLowerCase().includes(search) ||
+      biz.category.toLowerCase().includes(search) ||
+      biz.city.toLowerCase().includes(search) ||
+      biz.country.toLowerCase().includes(search)
+    );
+
+  });
+
+  drpDisplayBusinesses(filtered);
+
+}
+
+// LOAD SAVED BUSINESSES
+drpDisplayBusinesses();
+
+</script>
+
+<!-- DRP PART 4.2 END -->
+  
+</script>
+  <!-- ================================= -->
+<!-- DRP PART 4.3 -->
+<!-- JOBS & EMPLOYMENT SYSTEM -->
+<!-- ================================= -->
+
+<style>
+.drp-jobs {
+  max-width: 1100px;
+  margin: auto;
+  padding: 20px;
+  color: #222;
+}
+
+.drp-jobs h2 {
+  text-align: center;
+  color: #1877f2;
+}
+
+.drp-job-card {
+  background: white;
+  padding: 18px;
+  margin: 15px 0;
+  border-radius: 14px;
+  box-shadow: 0 3px 15px #00000012;
+}
+
+.drp-jobs input,
+.drp-jobs select,
+.drp-jobs textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 13px;
+  margin: 7px 0;
+  border: 1px solid #ddd;
+  border-radius: 9px;
+  font-size: 15px;
+}
+
+.drp-jobs button {
+  background: #1877f2;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 9px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.drp-job-list {
+  display: grid;
+  grid-template-columns:
+  repeat(auto-fit,minmax(230px,1fr));
+  gap: 15px;
+}
+
+.drp-job-item {
+  background: white;
+  padding: 16px;
+  border: 1px solid #eee;
+  border-radius: 12px;
+}
+
+.drp-job-item h3 {
+  color: #1877f2;
+}
+
+.drp-apply {
+  display: inline-block;
+  margin-top: 10px;
+  background: #159447;
+  color: white;
+  padding: 9px 15px;
+  border-radius: 7px;
+  text-decoration: none;
+}
+
+</style>
+
+<section class="drp-jobs" id="drpJobs">
+
+<h2>DRP Jobs Worldwide</h2>
+
+<p style="text-align:center">
+Find Jobs | Hire People | Build Your Future
+</p>
+
+<div class="drp-job-card">
+
+<h3>Post A New Job</h3>
+
+<form id="drpJobForm">
+
+<input
+id="drpJobTitle"
+placeholder="Job Title"
+required>
+
+<input
+id="drpJobCompany"
+placeholder="Company Name"
+required>
+
+<select id="drpJobCategory" required>
+<option value="">Select Job Category</option>
+<option>Construction</option>
+<option>Engineering</option>
+<option>Computer & IT</option>
+<option>Marketing</option>
+<option>Sales</option>
+<option>Education</option>
+<option>Healthcare</option>
+<option>Office Work</option>
+<option>Driver</option>
+<option>Other</option>
+</select>
+
+<input
+id="drpJobCountry"
+placeholder="Country"
+required>
+
+<input
+id="drpJobCity"
+placeholder="City"
+required>
+
+<select id="drpJobType" required>
+<option value="">Employment Type</option>
+<option>Full Time</option>
+<option>Part Time</option>
+<option>Work From Home</option>
+<option>Contract</option>
+</select>
+
+<input
+id="drpJobSalary"
+placeholder="Salary / Payment Details">
+
+<textarea
+id="drpJobDescription"
+placeholder="Job Description"
+rows="4"
+required></textarea>
+
+<input
+id="drpJobContact"
+type="email"
+placeholder="Employer Contact Email"
+required>
+
+<button type="submit">
+Publish Job
+</button>
+
+</form>
+</div>
+
+<div class="drp-job-card">
+
+<h3>Find Your Job</h3>
+
+<input
+id="drpJobSearch"
+placeholder="Search Job, City, Company..."
+oninput="drpSearchJobs()">
+
+<div class="drp-job-list"
+id="drpJobList">
+
+<p>No Jobs Available Yet.</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- DRP PART 4.3 END -->
+ <!-- ================================= -->
+<!-- DRP PART 4.4 START -->
+<!-- JOBS WORKING SYSTEM -->
+<!-- ================================= -->
+
+<script>
+
+let drpJobsData = JSON.parse(
+  localStorage.getItem("drpJobsData") || "[]"
+);
+
+// PUBLISH JOB
+document.getElementById("drpJobForm")
+.addEventListener("submit", function(e) {
+
+  e.preventDefault();
+
+  const job = {
+    id: Date.now(),
+    title: document.getElementById("drpJobTitle").value.trim(),
+    company: document.getElementById("drpJobCompany").value.trim(),
+    category: document.getElementById("drpJobCategory").value,
+    country: document.getElementById("drpJobCountry").value.trim(),
+    city: document.getElementById("drpJobCity").value.trim(),
+    type: document.getElementById("drpJobType").value,
+    salary: document.getElementById("drpJobSalary").value.trim(),
+    description: document.getElementById("drpJobDescription").value.trim(),
+    email: document.getElementById("drpJobContact").value.trim(),
+    date: new Date().toISOString()
+  };
+
+  drpJobsData.unshift(job);
+
+  localStorage.setItem(
+    "drpJobsData",
+    JSON.stringify(drpJobsData)
+  );
+
+  this.reset();
+
+  drpDisplayJobs();
+
+  alert("DRP Job Published Successfully!");
+
+});
+
+
+// DISPLAY JOBS
+function drpDisplayJobs(list = drpJobsData) {
+
+  const container = document.getElementById(
+    "drpJobList"
+  );
+
+  container.replaceChildren();
+
+  if (list.length === 0) {
+    const empty = document.createElement("p");
+    empty.textContent = "No Jobs Found.";
+    container.appendChild(empty);
+    return;
+  }
+
+  list.forEach(function(job) {
+
+    const card = document.createElement("div");
+    card.className = "drp-job-item";
+
+    const title = document.createElement("h3");
+    title.textContent = job.title;
+
+    const company = document.createElement("p");
+    company.textContent = "Company: " + job.company;
+
+    const category = document.createElement("p");
+    category.textContent = "Category: " + job.category;
+
+    const location = document.createElement("p");
+    location.textContent = "Location: " + job.city + ", " + job.country;
+
+    const type = document.createElement("p");
+    type.textContent = "Job Type: " + job.type;
+
+    const salary = document.createElement("p");
+    salary.textContent = "Salary: " + (job.salary || "Not Specified");
+
+    const description = document.createElement("p");
+    description.textContent = job.description;
+
+    const apply = document.createElement("a");
+    apply.className = "drp-apply";
+    apply.textContent = "Apply Now";
+
+    apply.href =
+      "mailto:" + encodeURIComponent(job.email) +
+      "?subject=" + encodeURIComponent("Job Application: " + job.title);
+
+    card.append(
+      title,
+      company,
+      category,
+      location,
+      type,
+      salary,
+      description,
+      apply
+    );
+
+    container.appendChild(card);
+
+  });
+
+}
+
+
+// SEARCH JOBS
+function drpSearchJobs() {
+
+  const search = document.getElementById(
+    "drpJobSearch"
+  ).value.toLowerCase().trim();
+
+  const filtered = drpJobsData.filter(function(job) {
+
+    return (
+      job.title.toLowerCase().includes(search) ||
+      job.company.toLowerCase().includes(search) ||
+      job.category.toLowerCase().includes(search) ||
+      job.city.toLowerCase().includes(search) ||
+      job.country.toLowerCase().includes(search) ||
+      job.type.toLowerCase().includes(search)
+    );
+
+  });
+
+  drpDisplayJobs(filtered);
+
+}
+
+
+// LOAD SAVED JOBS
+drpDisplayJobs();
+
+</script>
+
+<!-- ================================= -->
+<!-- DRP PART 4.4 END -->
+<!-- ================================= -->
+ <!-- ================================= -->
+<!-- DRP PART 4.5 START -->
+<!-- USER PROFILE SYSTEM -->
+<!-- ================================= -->
+
+<style>
+.drp-profile {
+  max-width: 750px;
+  margin: 25px auto;
+  padding: 18px;
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 3px 18px #00000012;
+  color: #222;
+}
+
+.drp-profile h2 {
+  text-align: center;
+  color: #1877f2;
+}
+
+.drp-profile-photo {
+  width: 115px;
+  height: 115px;
+  border-radius: 50%;
+  object-fit: cover;
+  display: block;
+  margin: 15px auto;
+  border: 3px solid #1877f2;
+  background: #eee;
+}
+
+.drp-profile input,
+.drp-profile textarea {
+  width: 100%;
+  padding: 13px;
+  margin: 8px 0;
+  border: 1px solid #ddd;
+  border-radius: 9px;
+  box-sizing: border-box;
+  font-size: 15px;
+}
+
+.drp-profile button {
+  background: #1877f2;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 9px;
+  cursor: pointer;
+  font-weight: bold;
+  margin: 5px;
+}
+
+.drp-profile-preview {
+  text-align: center;
+  padding: 15px;
+  background: #f5f8ff;
+  border-radius: 12px;
+  margin-top: 20px;
+}
+
+</style>
+
+<section class="drp-profile" id="drpProfile">
+
+<h2>DRP User Profile</h2>
+
+<div class="drp-profile-preview">
+
+<img
+id="drpProfilePreview"
+class="drp-profile-photo"
+src="https://placehold.co/150x150?text=DRP"
+alt="Profile Photo">
+
+<h3 id="drpPreviewName">Your Name</h3>
+
+<p id="drpPreviewUsername">@username</p>
+
+<p id="drpPreviewBio">Your Bio</p>
+
+<p id="drpPreviewLocation">Your Location</p>
+
+<p id="drpPreviewProfession">Your Profession</p>
+
+</div>
+
+<h3>Edit Your Profile</h3>
+
+<form id="drpProfileForm">
+
+<label>Profile Photo</label>
+
+<input
+type="file"
+id="drpProfilePhoto"
+accept="image/*">
+
+<input
+type="text"
+id="drpProfileName"
+placeholder="Full Name"
+required>
+
+<input
+type="text"
+id="drpProfileUsername"
+placeholder="Username"
+required>
+
+<textarea
+id="drpProfileBio"
+placeholder="Write About Yourself"
+rows="3"></textarea>
+
+<input
+type="text"
+id="drpProfileCountry"
+placeholder="Country">
+
+<input
+type="text"
+id="drpProfileCity"
+placeholder="City">
+
+<input
+type="text"
+id="drpProfileProfession"
+placeholder="Your Profession">
+
+<input
+type="url"
+id="drpProfileWebsite"
+placeholder="Your Website Link">
+
+<button type="submit">
+Save Profile
+</button>
+
+<button type="reset">
+Reset Form
+</button>
+
+</form>
+
+</section>
+
+<!-- ================================= -->
+<!-- DRP PART 4.5 END -->
+<!-- ================================= -->
+  <!-- ================================= -->
+<!-- DRP PART 4.6 START -->
+<!-- PROFILE WORKING SYSTEM -->
+<!-- ================================= -->
+
+<script>
+
+const drpProfileForm =
+document.getElementById("drpProfileForm");
+
+const drpProfileFields = [
+  "drpProfileName",
+  "drpProfileUsername",
+  "drpProfileBio",
+  "drpProfileCountry",
+  "drpProfileCity",
+  "drpProfileProfession",
+  "drpProfileWebsite"
+];
+
+let drpProfilePhotoData = "";
+
+
+// PHOTO PREVIEW
+document.getElementById("drpProfilePhoto")
+.addEventListener("change", function(e) {
+
+  const file = e.target.files[0];
+
+  if (!file) return;
+
+  if (!file.type.startsWith("image/")) {
+    alert("Please select a valid image.");
+    return;
+  }
+
+  if (file.size > 2 * 1024 * 1024) {
+    alert("Image size must be below 2 MB.");
+    e.target.value = "";
+    return;
+  }
+
+  const reader = new FileReader();
+
+  reader.onload = function(event) {
+
+    drpProfilePhotoData = event.target.result;
+
+    document.getElementById(
+      "drpProfilePreview"
+    ).src = drpProfilePhotoData;
+
+  };
+
+  reader.readAsDataURL(file);
+
+});
+
+
+// UPDATE PROFILE PREVIEW
+function drpUpdateProfilePreview(profile) {
+
+  document.getElementById("drpPreviewName").textContent =
+    profile.name || "Your Name";
+
+  document.getElementById("drpPreviewUsername").textContent =
+    "@" + (profile.username || "username");
+
+  document.getElementById("drpPreviewBio").textContent =
+    profile.bio || "Your Bio";
+
+  document.getElementById("drpPreviewLocation").textContent =
+    [profile.city, profile.country].filter(Boolean).join(", ") ||
+    "Your Location";
+
+  document.getElementById("drpPreviewProfession").textContent =
+    profile.profession || "Your Profession";
+
+  if (profile.photo) {
+    document.getElementById(
+      "drpProfilePreview"
+    ).src = profile.photo;
+  }
+
+}
+
+
+// SAVE PROFILE
+drpProfileForm.addEventListener("submit", function(e) {
+
+  e.preventDefault();
+
+  const profile = {
+    name: document.getElementById("drpProfileName").value.trim(),
+    username: document.getElementById("drpProfileUsername").value.trim(),
+    bio: document.getElementById("drpProfileBio").value.trim(),
+    country: document.getElementById("drpProfileCountry").value.trim(),
+    city: document.getElementById("drpProfileCity").value.trim(),
+    profession: document.getElementById("drpProfileProfession").value.trim(),
+    website: document.getElementById("drpProfileWebsite").value.trim(),
+    photo: drpProfilePhotoData
+  };
+
+  try {
+
+    localStorage.setItem(
+      "drpUserProfile",
+      JSON.stringify(profile)
+    );
+
+    drpUpdateProfilePreview(profile);
+
+    alert("DRP Profile Saved Successfully!");
+
+  } catch(error) {
+
+    alert("Storage full. Please use a smaller profile photo.");
+
+  }
+
+});
+
+
+// LOAD SAVED PROFILE
+function drpLoadProfile() {
+
+  const saved = localStorage.getItem("drpUserProfile");
+
+  if (!saved) return;
+
+  try {
+
+    const profile = JSON.parse(saved);
+
+    drpProfileFields.forEach(function(id) {
+
+      const field = document.getElementById(id);
+
+      const key = {
+        drpProfileName: "name",
+        drpProfileUsername: "username",
+        drpProfileBio: "bio",
+        drpProfileCountry: "country",
+        drpProfileCity: "city",
+        drpProfileProfession: "profession",
+        drpProfileWebsite: "website"
+      }[id];
+
+      field.value = profile[key] || "";
+
+    });
+
+    drpProfilePhotoData = profile.photo || "";
+
+    drpUpdateProfilePreview(profile);
+
+  } catch(error) {
+
+    console.error("DRP Profile Loading Error", error);
+
+  }
+
+}
+
+drpLoadProfile();
+
+</script>
+
+<!-- ================================= -->
+<!-- DRP PART 4.6 END -->
+<!-- ================================= -->
+  <!-- ================================= -->
+<!-- DRP PART 4.7 START -->
+<!-- SOCIAL FEED SYSTEM -->
+<!-- ================================= -->
+
+<style>
+.drp-feed {
+  max-width: 750px;
+  margin: 25px auto;
+  padding: 15px;
+  color: #222;
+}
+
+.drp-feed h2 {
+  text-align: center;
+  color: #1877f2;
+}
+
+.drp-post-box,
+.drp-feed-post {
+  background: white;
+  padding: 16px;
+  margin: 15px 0;
+  border-radius: 14px;
+  box-shadow: 0 3px 15px #00000012;
+}
+
+.drp-feed textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 13px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  resize: vertical;
+  font-size: 15px;
+}
+
+.drp-feed input[type="file"] {
+  margin: 12px 0;
+  max-width: 100%;
+}
+
+.drp-feed button {
+  background: #1877f2;
+  color: white;
+  border: none;
+  padding: 10px 17px;
+  border-radius: 9px;
+  margin: 5px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.drp-post-image {
+  width: 100%;
+  max-height: 450px;
+  object-fit: contain;
+  border-radius: 10px;
+  margin-top: 12px;
+}
+
+.drp-post-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  border-top: 1px solid #eee;
+  margin-top: 12px;
+  padding-top: 10px;
+}
+
+.drp-post-actions button {
+  background: #f0f2f5;
+  color: #1877f2;
+}
+
+.drp-post-user {
+  font-weight: bold;
+  color: #1877f2;
+}
+
+.drp-feed-post p {
+  overflow-wrap: anywhere;
+}
+
+@media(max-width:600px) {
+  .drp-feed {
+    padding: 8px;
+  }
+}
+</style>
+
+<section class="drp-feed" id="drpSocialFeed">
+
+<h2>DRP Social World</h2>
+
+<p style="text-align:center">
+Share Your Life | Connect The World
+</p>
+
+<div class="drp-post-box">
+
+<h3>Create A Post</h3>
+
+<form id="drpPostForm">
+
+<textarea
+id="drpPostText"
+placeholder="What's on your mind?"
+rows="4"></textarea>
+
+<input
+type="file"
+id="drpPostImage"
+accept="image/*">
+
+<button type="submit">
+Publish Post
+</button>
+
+</form>
+
+</div>
+
+<h3>Latest Posts</h3>
+
+<div id="drpFeedPosts">
+
+<p>No posts available yet.</p>
+
+</div>
+
+</section>
+
+<!-- ================================= -->
+<!-- DRP PART 4.7 END -->
+<!-- ================================= -->
+  <!-- ================================= -->
+<!-- DRP PART 4.8 START -->
+<!-- SOCIAL FEED WORKING SYSTEM -->
+<!-- ================================= -->
+
+<script>
+
+let drpPosts = JSON.parse(
+  localStorage.getItem("drpPosts") || "[]"
+);
+
+// CREATE POST
+document.getElementById("drpPostForm")
+.addEventListener("submit", function(e) {
+
+  e.preventDefault();
+
+  const text = document.getElementById(
+    "drpPostText"
+  ).value.trim();
+
+  const file = document.getElementById(
+    "drpPostImage"
+  ).files[0];
+
+  if (!text && !file) {
+    alert("Please write something or select a photo.");
+    return;
+  }
+
+  if (file && !file.type.startsWith("image/")) {
+    alert("Please select a valid image.");
+    return;
+  }
+
+  if (file && file.size > 2 * 1024 * 1024) {
+    alert("Please select an image below 2 MB.");
+    return;
+  }
+
+  function savePost(photo = "") {
+
+    const profile = JSON.parse(
+      localStorage.getItem("drpUserProfile") || "{}"
+    );
+
+    const post = {
+      id: Date.now(),
+      text: text,
+      photo: photo,
+      author: profile.name || "DRP User",
+      likes: 0,
+      comments: [],
+      date: new Date().toISOString()
+    };
+
+    drpPosts.unshift(post);
+
+    try {
+
+      localStorage.setItem(
+        "drpPosts",
+        JSON.stringify(drpPosts)
+      );
+
+      document.getElementById("drpPostText").value = "";
+      document.getElementById("drpPostImage").value = "";
+
+      drpDisplayPosts();
+
+      alert("Post Published Successfully!");
+
+    } catch(error) {
+
+      drpPosts.shift();
+
+      alert("Storage full. Please use a smaller image.");
+
+    }
+
+  }
+
+  if (file) {
+
+    const reader = new FileReader();
+
+    reader.onload = function(event) {
+      savePost(event.target.result);
+    };
+
+    reader.onerror = function() {
+      alert("Image could not be read.");
+    };
+
+    reader.readAsDataURL(file);
+
+  } else {
+
+    savePost();
+
+  }
+
+});
+
+
+// DISPLAY POSTS
+function drpDisplayPosts() {
+
+  const container = document.getElementById(
+    "drpFeedPosts"
+  );
+
+  container.replaceChildren();
+
+  if (drpPosts.length === 0) {
+
+    const empty = document.createElement("p");
+    empty.textContent = "No Posts Available Yet.";
+    container.appendChild(empty);
+
+    return;
+  }
+
+  drpPosts.forEach(function(post) {
+
+    const card = document.createElement("div");
+    card.className = "drp-feed-post";
+
+    const author = document.createElement("p");
+    author.className = "drp-post-user";
+    author.textContent = post.author;
+
+    const content = document.createElement("p");
+    content.textContent = post.text;
+
+    card.append(author, content);
+
+    if (post.photo) {
+
+      const img = document.createElement("img");
+
+      img.src = post.photo;
+      img.className = "drp-post-image";
+      img.alt = "DRP Post Image";
+
+      card.appendChild(img);
+
+    }
+
+    const actions = document.createElement("div");
+    actions.className = "drp-post-actions";
+
+    const like = document.createElement("button");
+    like.textContent = "👍 Like (" + post.likes + ")";
+
+    like.onclick = function() {
+      drpLikePost(post.id);
+    };
+
+    const comment = document.createElement("button");
+    comment.textContent = "💬 Comment";
+
+    comment.onclick = function() {
+      drpCommentPost(post.id);
+    };
+
+    const share = document.createElement("button");
+    share.textContent = "↗ Share";
+
+    share.onclick = function() {
+      drpSharePost(post.id);
+    };
+
+    actions.append(like, comment, share);
+    card.appendChild(actions);
+
+    const commentList = document.createElement("div");
+
+    (post.comments || []).forEach(function(item) {
+
+      const p = document.createElement("p");
+      p.textContent = "💬 " + item;
+
+      commentList.appendChild(p);
+
+    });
+
+    card.appendChild(commentList);
+    container.appendChild(card);
+
+  });
+
+}
+
+
+// LIKE POST
+function drpLikePost(id) {
+
+  const post = drpPosts.find(
+    item => item.id === id
+  );
+
+  if (!post) return;
+
+  post.likes++;
+
+  drpSavePosts();
+
+}
+
+
+// COMMENT POST
+function drpCommentPost(id) {
+
+  const message = prompt("Write your comment:");
+
+  if (!message || !message.trim()) return;
+
+  const post = drpPosts.find(
+    item => item.id === id
+  );
+
+  if (!post) return;
+
+  post.comments.push(message.trim());
+
+  drpSavePosts();
+
+}
+
+
+// SHARE POST
+function drpSharePost(id) {
+
+  const post = drpPosts.find(
+    item => item.id === id
+  );
+
+  if (!post) return;
+
+  const shareText =
+    post.author + ": " + post.text;
+
+  if (navigator.share) {
+
+    navigator.share({
+      title: "DRP Social World",
+      text: shareText
+    }).catch(function() {});
+
+  } else if (navigator.clipboard) {
+
+    navigator.clipboard.writeText(shareText)
+      .then(function() {
+        alert("Post text copied!");
+      })
+      .catch(function() {
+        alert("Sharing is not available.");
+      });
+
+  } else {
+
+    alert(shareText);
+
+  }
+
+}
+
+
+// SAVE POSTS
+function drpSavePosts() {
+
+  try {
+
+    localStorage.setItem(
+      "drpPosts",
+      JSON.stringify(drpPosts)
+    );
+
+    drpDisplayPosts();
+
+  } catch(error) {
+
+    alert("Unable to save post.");
+
+  }
+
+}
+
+
+// LOAD POSTS
+drpDisplayPosts();
+
+</script>
+
+<!-- ================================= -->
+<!-- DRP PART 4.8 END -->
+<!-- ================================= -->
+  <!-- ================================= -->
+<!-- DRP PART 4.9 START -->
+<!-- REELS & VIDEO SYSTEM -->
+<!-- ================================= -->
+
+<style>
+
+.drp-reels {
+  max-width: 850px;
+  margin: 25px auto;
+  padding: 15px;
+  color: #222;
+}
+
+.drp-reels h2 {
+  text-align: center;
+  color: #1877f2;
+}
+
+.drp-reel-upload,
+.drp-reel-card {
+  background: white;
+  padding: 16px;
+  margin: 15px 0;
+  border-radius: 14px;
+  box-shadow: 0 3px 15px #00000012;
+}
+
+.drp-reels input,
+.drp-reels textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px;
+  margin: 8px 0;
+  border: 1px solid #ddd;
+  border-radius: 9px;
+}
+
+.drp-reels button {
+  background: #1877f2;
+  color: white;
+  padding: 11px 18px;
+  border: none;
+  border-radius: 9px;
+  margin: 5px;
+  cursor: pointer;
+}
+
+.drp-reel-card video {
+  width: 100%;
+  max-height: 550px;
+  background: black;
+  border-radius: 12px;
+}
+
+.drp-reel-caption {
+  font-weight: bold;
+  margin: 10px 0;
+}
+
+</style>
+
+<section class="drp-reels" id="drpReels">
+
+<h2>DRP Reels & Videos</h2>
+
+<p style="text-align:center">
+Create Videos | Share Moments | Reach The World
+</p>
+
+<div class="drp-reel-upload">
+
+<h3>Upload Your Video</h3>
+
+<form id="drpReelForm">
+
+<input
+type="file"
+id="drpReelFile"
+accept="video/*"
+required>
+
+<textarea
+id="drpReelCaption"
+placeholder="Write your video caption..."
+rows="3"></textarea>
+
+<button type="submit">
+Publish Video
+</button>
+
+</form>
+
+</div>
+
+<h3>Explore Reels</h3>
+
+<div id="drpReelFeed">
+
+<p>No Videos Available Yet.</p>
+
+</div>
+
+</section>
+
+<!-- ================================= -->
+<!-- DRP PART 4.9 END -->
+<!-- ================================= -->
+  <!-- DRP PART 4.10 START -->
+<script>
+/* DRP REELS WORKING SYSTEM */
+
+let drpReelData = [];
+
+function drpDisplayReels() {
+    const feed = document.getElementById("drpReelFeed");
+    if (!feed) return;
+
+    feed.innerHTML = "";
+
+    drpReelData.forEach((reel, index) => {
+        const card = document.createElement("div");
+        card.className = "drp-reel-card";
+
+        const video = document.createElement("video");
+        video.src = reel.videoUrl;
+        video.controls = true;
+        video.playsInline = true;
+        video.style.width = "100%";
+        video.style.maxHeight = "500px";
+        video.style.borderRadius = "12px";
+
+        const caption = document.createElement("p");
+        caption.textContent = reel.caption || "DRP Reel";
+
+        const likes = document.createElement("p");
+        likes.textContent = "❤️ " + reel.likes + " Likes";
+
+        const likeButton = document.createElement("button");
+        likeButton.textContent = "❤️ Like";
+        likeButton.type = "button";
+        likeButton.onclick = function() {
+            drpLikeReel(index);
+        };
+
+        card.appendChild(video);
+        card.appendChild(caption);
+        card.appendChild(likes);
+        card.appendChild(likeButton);
+
+        feed.appendChild(card);
+    });
+}
+
+function drpLikeReel(index) {
+    if (!drpReelData[index]) return;
+
+    drpReelData[index].likes++;
+    drpDisplayReels();
+}
+
+const drpReelForm = document.getElementById("drpReelForm");
+
+if (drpReelForm) {
+    drpReelForm.addEventListener("submit", function(event) {
+        event.preventDefault();
+
+        const fileInput = document.getElementById("drpReelFile");
+        const captionInput = document.getElementById("drpReelCaption");
+
+        if (!fileInput || !fileInput.files.length) {
+            alert("Please select a video first.");
+            return;
+        }
+
+        const file = fileInput.files[0];
+
+        if (!file.type.startsWith("video/")) {
+            alert("Please select a valid video file.");
+            return;
+        }
+
+        if (file.size > 50 * 1024 * 1024) {
+            alert("Video size must be 50 MB or less.");
+            return;
+        }
+
+        const videoUrl = URL.createObjectURL(file);
+
+        drpReelData.unshift({
+            videoUrl: videoUrl,
+            caption: captionInput.value.trim(),
+            likes: 0
+        });
+
+        drpDisplayReels();
+
+        drpReelForm.reset();
+
+        alert("Your DRP Reel has been added!");
+    });
+}
+
+drpDisplayReels();
+
+/* DRP PART 4.10 END */
+</script>
+<!-- DRP PART 4.10 END -->
+  <!-- DRP PART 4.11 START -->
+
+<style>
+.drp-market {
+    background: #ffffff;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 16px;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.08);
+}
+.drp-market h2 {
+    color: #1877f2;
+    margin-bottom: 15px;
+}
+.drp-market input,
+.drp-market textarea,
+.drp-market select {
+    width: 100%;
+    padding: 12px;
+    margin: 7px 0;
+    border: 1px solid #ddd;
+    border-radius: 9px;
+    box-sizing: border-box;
+}
+.drp-market button {
+    background: #1877f2;
+    color: white;
+    border: 0;
+    padding: 11px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 8px;
+}
+.drp-product-card {
+    border: 1px solid #e5e5e5;
+    border-radius: 12px;
+    padding: 14px;
+    margin-top: 15px;
+}
+.drp-product-card img {
+    width: 100%;
+    max-height: 250px;
+    object-fit: contain;
+    border-radius: 10px;
+}
+.drp-product-price {
+    color: #138b45;
+    font-size: 20px;
+    font-weight: bold;
+}
+</style>
+
+<section class="drp-market" id="drpMarketplace">
+
+    <h2>🛒 DRP Marketplace</h2>
+    <p>Buy and Sell Products Worldwide</p>
+
+    <form id="drpProductForm">
+
+        <input
+            type="text"
+            id="drpProductName"
+            placeholder="Product Name"
+            required
+        >
+
+        <select id="drpProductCategory" required>
+            <option value="">Select Category</option>
+            <option>Electronics</option>
+            <option>Mobile & Accessories</option>
+            <option>Vehicles</option>
+            <option>Property</option>
+            <option>Fashion</option>
+            <option>Home & Furniture</option>
+            <option>Agriculture</option>
+            <option>Other</option>
+        </select>
+
+        <input
+            type="number"
+            id="drpProductPrice"
+            placeholder="Price"
+            min="0"
+            required
+        >
+
+        <select id="drpProductCurrency">
+            <option value="INR">INR - Indian Rupee</option>
+            <option value="USD">USD - US Dollar</option>
+            <option value="AED">AED - UAE Dirham</option>
+            <option value="EUR">EUR - Euro</option>
+        </select>
+
+        <input
+            type="text"
+            id="drpProductCountry"
+            placeholder="Country"
+            required
+        >
+
+        <input
+            type="text"
+            id="drpProductCity"
+            placeholder="City"
+            required
+        >
+
+        <input
+            type="tel"
+            id="drpProductContact"
+            placeholder="Contact Number"
+            required
+        >
+
+        <input
+            type="file"
+            id="drpProductImage"
+            accept="image/*"
+        >
+
+        <textarea
+            id="drpProductDescription"
+            placeholder="Product Description"
+            rows="4"
+            required
+        ></textarea>
+
+        <button type="submit">Publish Product</button>
+
+    </form>
+
+    <hr>
+
+    <h3>Available Products</h3>
+
+    <input
+        type="search"
+        id="drpProductSearch"
+        placeholder="Search Products..."
+    >
+
+    <div id="drpProductList"></div>
+
+</section>
+
+<!-- DRP PART 4.11 END -->
+  <!-- DRP PART 4.12 START -->
+<script>
+/* DRP MARKETPLACE WORKING SYSTEM */
+
+let drpProductData = [];
+
+function drpDisplayProducts(searchText = "") {
+    const list = document.getElementById("drpProductList");
+    if (!list) return;
+
+    list.innerHTML = "";
+
+    const filtered = drpProductData.filter(product => {
+        const text = (
+            product.name + " " +
+            product.category + " " +
+            product.city + " " +
+            product.country
+        ).toLowerCase();
+
+        return text.includes(searchText.toLowerCase());
+    });
+
+    if (filtered.length === 0) {
+        list.textContent = "No products found.";
+        return;
+    }
+
+    filtered.forEach(product => {
+        const card = document.createElement("div");
+        card.className = "drp-product-card";
+
+        if (product.imageUrl) {
+            const img = document.createElement("img");
+            img.src = product.imageUrl;
+            img.alt = product.name;
+            card.appendChild(img);
+        }
+
+        const name = document.createElement("h3");
+        name.textContent = product.name;
+
+        const price = document.createElement("p");
+        price.className = "drp-product-price";
+        price.textContent =
+            product.currency + " " + product.price;
+
+        const category = document.createElement("p");
+        category.textContent = "Category: " + product.category;
+
+        const location = document.createElement("p");
+        location.textContent =
+            product.city + ", " + product.country;
+
+        const description = document.createElement("p");
+        description.textContent = product.description;
+
+        const contact = document.createElement("p");
+        contact.textContent = "Contact: " + product.contact;
+
+        card.append(
+            name,
+            price,
+            category,
+            location,
+            description,
+            contact
+        );
+
+        list.appendChild(card);
+    });
+}
+
+const drpProductForm =
+    document.getElementById("drpProductForm");
+
+if (drpProductForm) {
+    drpProductForm.addEventListener("submit", function(event) {
+        event.preventDefault();
+
+        const imageInput =
+            document.getElementById("drpProductImage");
+
+        const file = imageInput.files[0];
+
+        if (file && !file.type.startsWith("image/")) {
+            alert("Please select a valid image.");
+            return;
+        }
+
+        if (file && file.size > 2 * 1024 * 1024) {
+            alert("Image size must be 2 MB or less.");
+            return;
+        }
+
+        function saveProduct(imageUrl) {
+            const product = {
+                name: document.getElementById("drpProductName").value.trim(),
+                category: document.getElementById("drpProductCategory").value,
+                price: document.getElementById("drpProductPrice").value,
+                currency: document.getElementById("drpProductCurrency").value,
+                country: document.getElementById("drpProductCountry").value.trim(),
+                city: document.getElementById("drpProductCity").value.trim(),
+                contact: document.getElementById("drpProductContact").value.trim(),
+                description: document.getElementById("drpProductDescription").value.trim(),
+                imageUrl: imageUrl
+            };
+
+            drpProductData.unshift(product);
+            drpDisplayProducts();
+            drpProductForm.reset();
+
+            alert("Product published on this page!");
+        }
+
+        if (file) {
+            const reader = new FileReader();
+
+            reader.onload = function() {
+                saveProduct(reader.result);
+            };
+
+            reader.onerror = function() {
+                alert("Image could not be loaded.");
+            };
+
+            reader.readAsDataURL(file);
+        } else {
+            saveProduct("");
+        }
+    });
+}
+
+const drpProductSearch =
+    document.getElementById("drpProductSearch");
+
+if (drpProductSearch) {
+    drpProductSearch.addEventListener("input", function() {
+        drpDisplayProducts(this.value);
+    });
+}
+
+drpDisplayProducts();
+
+/* DRP PART 4.12 END */
+</script>
+<!-- DRP PART 4.12 END -->
+  <!-- DRP PART 4.13 START -->
+
+<style>
+.drp-settings {
+    background: #fff;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 16px;
+    box-shadow: 0 3px 15px rgba(0,0,0,.08);
+}
+.drp-settings h2 {
+    color: #1877f2;
+    margin-bottom: 15px;
+}
+.drp-setting-item {
+    padding: 14px 0;
+    border-bottom: 1px solid #eee;
+}
+.drp-settings input,
+.drp-settings select {
+    width: 100%;
+    padding: 12px;
+    margin-top: 8px;
+    border: 1px solid #ddd;
+    border-radius: 9px;
+    box-sizing: border-box;
+}
+.drp-settings button {
+    background: #1877f2;
+    color: white;
+    border: 0;
+    padding: 11px 18px;
+    border-radius: 8px;
+    margin-top: 10px;
+    cursor: pointer;
+}
+.drp-settings .drp-danger {
+    background: #d93025;
+}
+</style>
+
+<section class="drp-settings" id="drpUserSettings">
+
+    <h2>⚙️ DRP Account Settings</h2>
+
+    <div class="drp-setting-item">
+        <h3>🌐 Language</h3>
+        <select id="drpAccountLanguage">
+            <option value="en">English</option>
+            <option value="hi">हिन्दी</option>
+            <option value="ur">اردو</option>
+        </select>
+        <button type="button" id="drpSaveLanguage">
+            Save Language
+        </button>
+    </div>
+
+    <div class="drp-setting-item">
+        <h3>🔔 Notifications</h3>
+        <label>
+            <input type="checkbox" id="drpNotifications" checked>
+            Receive Notifications
+        </label>
+    </div>
+
+    <div class="drp-setting-item">
+        <h3>🔒 Privacy</h3>
+        <select id="drpProfilePrivacy">
+            <option value="public">Public Profile</option>
+            <option value="private">Private Profile</option>
+        </select>
+        <button type="button" id="drpSavePrivacy">
+            Save Privacy
+        </button>
+    </div>
+
+    <div class="drp-setting-item">
+        <h3>🛡️ Account Security</h3>
+        <p>Keep your password private. Never share your login code.</p>
+        <p id="drpSecurityMessage">
+            Security settings are ready for future secure login integration.
+        </p>
+    </div>
+
+    <div class="drp-setting-item">
+        <h3>🚪 Account Session</h3>
+        <button type="button" id="drpLogoutButton" class="drp-danger">
+            Logout
+        </button>
+    </div>
+
+</section>
+
+<!-- DRP PART 4.13 END -->
+
+<script>
+/* DRP USER SETTINGS WORKING SYSTEM */
+
+function drpSaveAccountSetting(key, value) {
+    try {
+        localStorage.setItem(key, value);
+    } catch (error) {
+        alert("Setting could not be saved on this device.");
+    }
+}
+
+const drpLanguage =
+    document.getElementById("drpAccountLanguage");
+
+const drpSavedLanguage =
+    localStorage.getItem("drpAccountLanguage");
+
+if (drpLanguage && drpSavedLanguage) {
+    drpLanguage.value = drpSavedLanguage;
+}
+
+document.getElementById("drpSaveLanguage")
+?.addEventListener("click", function() {
+    drpSaveAccountSetting(
+        "drpAccountLanguage",
+        drpLanguage.value
+    );
+    alert("Language preference saved.");
+});
+
+const drpPrivacy =
+    document.getElementById("drpProfilePrivacy");
+
+const drpSavedPrivacy =
+    localStorage.getItem("drpProfilePrivacy");
+
+if (drpPrivacy && drpSavedPrivacy) {
+    drpPrivacy.value = drpSavedPrivacy;
+}
+
+document.getElementById("drpSavePrivacy")
+?.addEventListener("click", function() {
+    drpSaveAccountSetting(
+        "drpProfilePrivacy",
+        drpPrivacy.value
+    );
+    alert("Privacy preference saved on this device.");
+});
+
+const drpNotifications =
+    document.getElementById("drpNotifications");
+
+if (drpNotifications) {
+    drpNotifications.checked =
+        localStorage.getItem("drpNotifications") !== "off";
+
+    drpNotifications.addEventListener("change", function() {
+        drpSaveAccountSetting(
+            "drpNotifications",
+            this.checked ? "on" : "off"
+        );
+    });
+}
+
+document.getElementById("drpLogoutButton")
+?.addEventListener("click", function() {
+    alert(
+        "Secure login system will be connected in the backend stage. No account has been deleted."
+    );
+});
+
+/* DRP PART 4.13 END */
+</script>
+  <!-- DRP PART 4.14 START -->
+
+<style>
+.drp-owner {
+    background: #101827;
+    color: white;
+    padding: 22px;
+    margin: 20px 0;
+    border-radius: 16px;
+}
+.drp-owner h2 {
+    color: #f5c451;
+    margin-bottom: 8px;
+}
+.drp-owner p {
+    color: #cbd5e1;
+}
+.drp-owner-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(140px,1fr));
+    gap: 12px;
+    margin-top: 20px;
+}
+.drp-owner-card {
+    background: #1e293b;
+    padding: 17px;
+    border: 1px solid #334155;
+    border-radius: 12px;
+}
+.drp-owner-card h3 {
+    color: #f5c451;
+    font-size: 16px;
+}
+.drp-owner-card p {
+    font-size: 13px;
+}
+.drp-owner button {
+    background: #f5c451;
+    color: #101827;
+    border: 0;
+    padding: 10px 14px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 10px;
+}
+.drp-owner input {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    border-radius: 8px;
+    border: 1px solid #475569;
+    box-sizing: border-box;
+}
+.drp-owner-status {
+    background: #172b25;
+    padding: 12px;
+    border-radius: 8px;
+    margin-top: 15px;
+}
+</style>
+
+<section class="drp-owner" id="drpOwnerDashboard">
+
+    <h2>👑 DRP OWNER CONTROL CENTER</h2>
+
+    <p>Platform Management & Super Admin Dashboard</p>
+
+    <div class="drp-owner-status">
+        <strong>Owner Panel Preview</strong>
+        <p>
+            This is a dashboard design preview.
+            Secure owner access will be connected through the backend.
+        </p>
+    </div>
+
+    <div class="drp-owner-grid">
+
+        <div class="drp-owner-card">
+            <h3>👥 Users</h3>
+            <p>Manage platform users</p>
+            <button type="button"
+                onclick="drpOwnerNotice('User Management')">
+                Open
+            </button>
+        </div>
+
+        <div class="drp-owner-card">
+            <h3>🛡️ Admins</h3>
+            <p>Manage delegated admins</p>
+            <button type="button"
+                onclick="drpOwnerNotice('Admin Management')">
+                Open
+            </button>
+        </div>
+
+        <div class="drp-owner-card">
+            <h3>💳 Payments</h3>
+            <p>Payment settings and records</p>
+            <button type="button"
+                onclick="drpOwnerNotice('Payment Management')">
+                Open
+            </button>
+        </div>
+
+        <div class="drp-owner-card">
+            <h3>📢 Advertisements</h3>
+            <p>Manage platform advertisements</p>
+            <button type="button"
+                onclick="drpOwnerNotice('Advertisement Management')">
+                Open
+            </button>
+        </div>
+
+        <div class="drp-owner-card">
+            <h3>🌍 Languages</h3>
+            <p>Manage global languages</p>
+            <button type="button"
+                onclick="drpOwnerNotice('Language Management')">
+                Open
+            </button>
+        </div>
+
+        <div class="drp-owner-card">
+            <h3>⚙️ Platform Settings</h3>
+            <p>Manage platform features</p>
+            <button type="button"
+                onclick="drpOwnerNotice('Platform Settings')">
+                Open
+            </button>
+        </div>
+
+        <div class="drp-owner-card">
+            <h3>🚨 Reports</h3>
+            <p>Review reported content</p>
+            <button type="button"
+                onclick="drpOwnerNotice('Reports Management')">
+                Open
+            </button>
+        </div>
+
+        <div class="drp-owner-card">
+            <h3>📊 Analytics</h3>
+            <p>Platform performance</p>
+            <button type="button"
+                onclick="drpOwnerNotice('Analytics')">
+                Open
+            </button>
+        </div>
+
+    </div>
+
+</section>
+
+<script>
+/* DRP OWNER DASHBOARD PREVIEW */
+
+function drpOwnerNotice(section) {
+    alert(
+        section +
+        " will be connected to the secure DRP Owner backend."
+    );
+}
+
+/* DRP PART 4.14 END */
+</script>
+
+<!-- DRP PART 4.14 END -->
+<!-- DRP PART 4.15 START -->
+
+<style>
+.drp-admin-panel {
+    background: #fff;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 16px;
+    box-shadow: 0 3px 15px rgba(0,0,0,.08);
+}
+.drp-admin-panel h2 {
+    color: #1877f2;
+}
+.drp-admin-panel input,
+.drp-admin-panel select {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    border: 1px solid #ddd;
+    border-radius: 9px;
+    box-sizing: border-box;
+}
+.drp-admin-panel button {
+    background: #1877f2;
+    color: white;
+    border: 0;
+    padding: 11px 16px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+.drp-admin-card {
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 14px;
+    margin-top: 12px;
+}
+.drp-admin-warning {
+    background: #fff4d6;
+    color: #795500;
+    padding: 12px;
+    border-radius: 8px;
+    margin: 12px 0;
+}
+</style>
+
+<section class="drp-admin-panel" id="drpAdminManagement">
+
+    <h2>🛡️ DRP Admin Management</h2>
+
+    <div class="drp-admin-warning">
+        Owner Account को कोई दूसरा Admin बदल या हटा नहीं सकता।
+        यह अभी केवल फ्रंटएंड डेमो है।
+    </div>
+
+    <form id="drpAdminForm">
+
+        <input
+            type="text"
+            id="drpAdminName"
+            placeholder="Admin Name"
+            required
+        >
+
+        <input
+            type="email"
+            id="drpAdminEmail"
+            placeholder="Admin Email"
+            required
+        >
+
+        <select id="drpAdminRole" required>
+            <option value="">Select Admin Role</option>
+            <option value="moderator">Content Moderator</option>
+            <option value="support">Customer Support</option>
+            <option value="business">Business Manager</option>
+            <option value="finance">Finance Viewer</option>
+        </select>
+
+        <button type="submit">Add Admin</button>
+
+    </form>
+
+    <h3 style="margin-top:22px;">Platform Admins</h3>
+
+    <div id="drpAdminList"></div>
+
+</section>
+
+<!-- DRP PART 4.15 END -->
+
+<script>
+/* DRP ADMIN MANAGEMENT PREVIEW */
+
+let drpAdminData = [];
+
+function drpDisplayAdmins() {
+    const list = document.getElementById("drpAdminList");
+    if (!list) return;
+
+    list.innerHTML = "";
+
+    if (drpAdminData.length === 0) {
+        list.textContent = "No admins added in this preview.";
+        return;
+    }
+
+    drpAdminData.forEach((admin, index) => {
+        const card = document.createElement("div");
+        card.className = "drp-admin-card";
+
+        const name = document.createElement("h3");
+        name.textContent = admin.name;
+
+        const email = document.createElement("p");
+        email.textContent = admin.email;
+
+        const role = document.createElement("p");
+        role.textContent = "Role: " + admin.role;
+
+        const remove = document.createElement("button");
+        remove.type = "button";
+        remove.textContent = "Remove from Preview";
+
+        remove.onclick = function() {
+            if (confirm("Remove this demo admin?")) {
+                drpAdminData.splice(index, 1);
+                drpDisplayAdmins();
+            }
+        };
+
+        card.append(name, email, role, remove);
+        list.appendChild(card);
+    });
+}
+
+const drpAdminForm =
+    document.getElementById("drpAdminForm");
+
+if (drpAdminForm) {
+    drpAdminForm.addEventListener("submit", function(event) {
+        event.preventDefault();
+
+        const name =
+            document.getElementById("drpAdminName").value.trim();
+
+        const email =
+            document.getElementById("drpAdminEmail").value.trim();
+
+        const role =
+            document.getElementById("drpAdminRole").value;
+
+        if (drpAdminData.some(
+            admin => admin.email.toLowerCase() === email.toLowerCase()
+        )) {
+            alert("This admin is already in the preview.");
+            return;
+        }
+
+        drpAdminData.push({
+            name: name,
+            email: email,
+            role: role
+        });
+
+        drpDisplayAdmins();
+        drpAdminForm.reset();
+
+        alert("Admin added to this temporary preview.");
+    });
+}
+
+drpDisplayAdmins();
+
+/* DRP PART 4.15 END */
+</script>
+
+<!-- DRP PART 4.15 END -->  
+  <!-- DRP PART 4.16 START -->
+
+<style>
+.drp-payment-panel {
+    background: #fff;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 16px;
+    box-shadow: 0 3px 15px rgba(0,0,0,.08);
+}
+.drp-payment-panel h2 {
+    color: #1877f2;
+}
+.drp-payment-panel input,
+.drp-payment-panel select {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    border: 1px solid #ddd;
+    border-radius: 9px;
+    box-sizing: border-box;
+}
+.drp-payment-panel button {
+    background: #1877f2;
+    color: white;
+    border: 0;
+    padding: 11px 16px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+.drp-payment-info {
+    background: #eef5ff;
+    padding: 12px;
+    border-radius: 9px;
+    margin: 12px 0;
+}
+</style>
+
+<section class="drp-payment-panel" id="drpPaymentManagement">
+
+    <h2>💳 DRP Payment Management</h2>
+
+    <div class="drp-payment-info">
+        <strong>Owner Payment Settings</strong>
+        <p>Set your payment method details for the future payment integration.</p>
+    </div>
+
+    <form id="drpPaymentForm">
+
+        <label>Select Payment Method</label>
+
+        <select id="drpPaymentMethod" required>
+            <option value="">Choose Method</option>
+            <option value="PhonePe">PhonePe</option>
+            <option value="Google Pay">Google Pay</option>
+            <option value="Bank Transfer">Bank Transfer</option>
+            <option value="Payment Link">Payment Link</option>
+        </select>
+
+        <input
+            type="text"
+            id="drpPaymentTitle"
+            placeholder="Payment Display Name"
+            required
+        >
+
+        <input
+            type="text"
+            id="drpPaymentReference"
+            placeholder="UPI ID / Payment Link / Bank Reference"
+            required
+        >
+
+        <select id="drpPaymentCurrency">
+            <option value="INR">INR - Indian Rupee</option>
+            <option value="USD">USD - US Dollar</option>
+            <option value="AED">AED - UAE Dirham</option>
+            <option value="EUR">EUR - Euro</option>
+        </select>
+
+        <button type="submit">Save Payment Setting</button>
+
+    </form>
+
+    <h3 style="margin-top:22px;">Saved Payment Methods</h3>
+
+    <div id="drpPaymentList"></div>
+
+</section>
+
+<!-- DRP PART 4.16 END -->
+
+<script>
+/* DRP PAYMENT SETTINGS PREVIEW */
+
+let drpPaymentData = [];
+
+function drpDisplayPayments() {
+    const list = document.getElementById("drpPaymentList");
+    if (!list) return;
+
+    list.innerHTML = "";
+
+    if (drpPaymentData.length === 0) {
+        list.textContent = "No payment methods saved in this preview.";
+        return;
+    }
+
+    drpPaymentData.forEach((payment, index) => {
+        const card = document.createElement("div");
+        card.className = "drp-admin-card";
+
+        const title = document.createElement("h3");
+        title.textContent = payment.title;
+
+        const method = document.createElement("p");
+        method.textContent = "Method: " + payment.method;
+
+        const reference = document.createElement("p");
+        reference.textContent = "Reference: " + payment.reference;
+
+        const currency = document.createElement("p");
+        currency.textContent = "Currency: " + payment.currency;
+
+        const remove = document.createElement("button");
+        remove.type = "button";
+        remove.textContent = "Remove from Preview";
+
+        remove.onclick = function() {
+            if (confirm("Remove this demo payment method?")) {
+                drpPaymentData.splice(index, 1);
+                drpDisplayPayments();
+            }
+        };
+
+        card.append(title, method, reference, currency, remove);
+        list.appendChild(card);
+    });
+}
+
+const drpPaymentForm =
+    document.getElementById("drpPaymentForm");
+
+if (drpPaymentForm) {
+    drpPaymentForm.addEventListener("submit", function(event) {
+        event.preventDefault();
+
+        const payment = {
+            method: document.getElementById("drpPaymentMethod").value,
+            title: document.getElementById("drpPaymentTitle").value.trim(),
+            reference: document.getElementById("drpPaymentReference").value.trim(),
+            currency: document.getElementById("drpPaymentCurrency").value
+        };
+
+        if (
+            payment.method === "Payment Link" &&
+            !/^https:\/\//i.test(payment.reference)
+        ) {
+            alert("Please enter a valid HTTPS payment link.");
+            return;
+        }
+
+        drpPaymentData.push(payment);
+        drpDisplayPayments();
+        drpPaymentForm.reset();
+
+        alert("Payment setting saved in this temporary preview.");
+    });
+}
+
+drpDisplayPayments();
+
+/* DRP PART 4.16 END */
+</script>
+
+<!-- DRP PART 4.16 END -->
+  <!-- DRP PART 4.17 START -->
+
+<style>
+.drp-ad-panel {
+    background: #fff;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 16px;
+    box-shadow: 0 3px 15px rgba(0,0,0,.08);
+}
+.drp-ad-panel h2 {
+    color: #1877f2;
+}
+.drp-ad-panel input,
+.drp-ad-panel textarea,
+.drp-ad-panel select {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    border: 1px solid #ddd;
+    border-radius: 9px;
+    box-sizing: border-box;
+}
+.drp-ad-panel button {
+    background: #1877f2;
+    color: white;
+    border: 0;
+    padding: 11px 16px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+.drp-ad-card {
+    border: 1px solid #ddd;
+    padding: 14px;
+    margin-top: 14px;
+    border-radius: 12px;
+}
+.drp-ad-card img {
+    width: 100%;
+    max-height: 220px;
+    object-fit: contain;
+}
+.drp-ad-price {
+    color: #138b45;
+    font-weight: bold;
+}
+</style>
+
+<section class="drp-ad-panel" id="drpAdvertisementManagement">
+
+    <h2>📢 DRP Advertisement Management</h2>
+
+    <p>Create and manage platform advertisement campaigns.</p>
+
+    <form id="drpAdForm">
+
+        <input
+            type="text"
+            id="drpAdTitle"
+            placeholder="Advertisement Title"
+            required
+        >
+
+        <input
+            type="text"
+            id="drpAdBusiness"
+            placeholder="Business / Brand Name"
+            required
+        >
+
+        <textarea
+            id="drpAdDescription"
+            placeholder="Advertisement Description"
+            rows="3"
+            required
+        ></textarea>
+
+        <input
+            type="url"
+            id="drpAdLink"
+            placeholder="Website Link (https://...)"
+        >
+
+        <input
+            type="number"
+            id="drpAdPrice"
+            placeholder="Advertisement Price"
+            min="0"
+            required
+        >
+
+        <select id="drpAdCurrency">
+            <option value="INR">INR - Indian Rupee</option>
+            <option value="USD">USD - US Dollar</option>
+            <option value="AED">AED - UAE Dirham</option>
+            <option value="EUR">EUR - Euro</option>
+        </select>
+
+        <select id="drpAdDuration">
+            <option value="7 Days">7 Days</option>
+            <option value="15 Days">15 Days</option>
+            <option value="30 Days">30 Days</option>
+            <option value="90 Days">90 Days</option>
+        </select>
+
+        <input
+            type="file"
+            id="drpAdImage"
+            accept="image/*"
+        >
+
+        <button type="submit">Create Advertisement</button>
+
+    </form>
+
+    <h3 style="margin-top:22px;">Advertisement Campaigns</h3>
+
+    <div id="drpAdList"></div>
+
+</section>
+
+<!-- DRP PART 4.17 END -->
+
+<script>
+/* DRP ADVERTISEMENT WORKING PREVIEW */
+
+let drpAdData = [];
+
+function drpDisplayAds() {
+    const list = document.getElementById("drpAdList");
+    if (!list) return;
+
+    list.innerHTML = "";
+
+    if (drpAdData.length === 0) {
+        list.textContent = "No advertisements created yet.";
+        return;
+    }
+
+    drpAdData.forEach((ad, index) => {
+        const card = document.createElement("div");
+        card.className = "drp-ad-card";
+
+        if (ad.image) {
+            const image = document.createElement("img");
+            image.src = ad.image;
+            image.alt = ad.title;
+            card.appendChild(image);
+        }
+
+        const title = document.createElement("h3");
+        title.textContent = ad.title;
+
+        const business = document.createElement("p");
+        business.textContent = "Business: " + ad.business;
+
+        const description = document.createElement("p");
+        description.textContent = ad.description;
+
+        const price = document.createElement("p");
+        price.className = "drp-ad-price";
+        price.textContent =
+            "Price: " + ad.currency + " " + ad.price;
+
+        const duration = document.createElement("p");
+        duration.textContent = "Duration: " + ad.duration;
+
+        card.append(title, business, description, price, duration);
+
+        if (ad.link) {
+            const link = document.createElement("a");
+            link.href = ad.link;
+            link.target = "_blank";
+            link.rel = "noopener noreferrer";
+            link.textContent = "Visit Advertiser Website";
+            card.appendChild(link);
+        }
+
+        const remove = document.createElement("button");
+        remove.type = "button";
+        remove.textContent = "Remove from Preview";
+
+        remove.onclick = function() {
+            if (confirm("Remove this demo advertisement?")) {
+                drpAdData.splice(index, 1);
+                drpDisplayAds();
+            }
+        };
+
+        card.appendChild(remove);
+        list.appendChild(card);
+    });
+}
+
+const drpAdForm = document.getElementById("drpAdForm");
+
+if (drpAdForm) {
+    drpAdForm.addEventListener("submit", function(event) {
+        event.preventDefault();
+
+        const imageInput = document.getElementById("drpAdImage");
+        const file = imageInput.files[0];
+
+        if (file && !file.type.startsWith("image/")) {
+            alert("Please select a valid image.");
+            return;
+        }
+
+        if (file && file.size > 2 * 1024 * 1024) {
+            alert("Image size must be 2 MB or less.");
+            return;
+        }
+
+        const linkValue =
+            document.getElementById("drpAdLink").value.trim();
+
+        if (linkValue && !/^https:\/\//i.test(linkValue)) {
+            alert("Please use a secure HTTPS website link.");
+            return;
+        }
+
+        function saveAd(imageData) {
+            const ad = {
+                title: document.getElementById("drpAdTitle").value.trim(),
+                business: document.getElementById("drpAdBusiness").value.trim(),
+                description: document.getElementById("drpAdDescription").value.trim(),
+                link: linkValue,
+                price: document.getElementById("drpAdPrice").value,
+                currency: document.getElementById("drpAdCurrency").value,
+                duration: document.getElementById("drpAdDuration").value,
+                image: imageData
+            };
+
+            drpAdData.unshift(ad);
+            drpDisplayAds();
+            drpAdForm.reset();
+
+            alert("Advertisement added to temporary preview.");
+        }
+
+        if (file) {
+            const reader = new FileReader();
+
+            reader.onload = function() {
+                saveAd(reader.result);
+            };
+
+            reader.onerror = function() {
+                alert("Advertisement image could not be loaded.");
+            };
+
+            reader.readAsDataURL(file);
+        } else {
+            saveAd("");
+        }
+    });
+}
+
+drpDisplayAds();
+
+/* DRP PART 4.17 END */
+</script>
+
+<!-- DRP PART 4.17 END -->
+/* =================================
+   DRP GLOBAL LANGUAGE SYSTEM
+   PART 4.18.1
+================================= */
+
+const DRP_LANGUAGE = {
+
+  current: "en",
+
+  supported: [
+    "en",
+    "hi",
+    "ur"
+  ],
+
+  translations: {
+
+    en: {
+      home: "Home",
+      login: "Login",
+      signup: "Sign Up",
+      logout: "Logout",
+      profile: "Profile",
+      settings: "Settings",
+      search: "Search",
+      notifications: "Notifications",
+      messages: "Messages",
+      friends: "Friends",
+      followers: "Followers",
+      following: "Following",
+      post: "Post",
+      comment: "Comment",
+      share: "Share",
+      like: "Like",
+      save: "Save",
+      cancel: "Cancel",
+      submit: "Submit",
+      language: "Language",
+      welcome: "Welcome to DRP"
+    },
+
+    hi: {
+      home: "होम",
+      login: "लॉगिन",
+      signup: "साइन अप",
+      logout: "लॉग आउट",
+      profile: "प्रोफाइल",
+      settings: "सेटिंग्स",
+      search: "खोजें",
+      notifications: "सूचनाएँ",
+      messages: "संदेश",
+      friends: "दोस्त",
+      followers: "फॉलोअर्स",
+      following: "फॉलोइंग",
+      post: "पोस्ट",
+      comment: "कमेंट",
+      share: "शेयर",
+      like: "लाइक",
+      save: "सेव करें",
+      cancel: "रद्द करें",
+      submit: "जमा करें",
+      language: "भाषा",
+      welcome: "DRP में आपका स्वागत है"
+    },
+
+    ur: {
+      home: "ہوم",
+      login: "لاگ ان",
+      signup: "سائن اپ",
+      logout: "لاگ آؤٹ",
+      profile: "پروفائل",
+      settings: "ترتیبات",
+      search: "تلاش",
+      notifications: "اطلاعات",
+      messages: "پیغامات",
+      friends: "دوست",
+      followers: "فالورز",
+      following: "فالوونگ",
+      post: "پوسٹ",
+      comment: "تبصرہ",
+      share: "شیئر",
+      like: "پسند",
+      save: "محفوظ کریں",
+      cancel: "منسوخ",
+      submit: "جمع کریں",
+      language: "زبان",
+      welcome: "DRP میں خوش آمدید"
+    }
+
+  }
+};
+  /* =================================
+   DRP GLOBAL LANGUAGE SYSTEM
+   PART 4.18.2
+================================= */
+
+function DRP_setLanguage(language) {
+
+  if (!DRP_LANGUAGE.supported.includes(language)) {
+    language = "en";
+  }
+
+  DRP_LANGUAGE.current = language;
+
+  try {
+    localStorage.setItem(
+      "DRP_LANGUAGE",
+      language
+    );
+  } catch (error) {
+    console.warn("DRP language storage unavailable");
+  }
+
+  document.documentElement.lang = language;
+
+  document.documentElement.dir =
+    language === "ur" ? "rtl" : "ltr";
+
+  DRP_applyTranslations();
+
+}
+
+
+/* GET TRANSLATED TEXT */
+
+function DRP_text(key) {
+
+  const language = DRP_LANGUAGE.current;
+
+  return (
+    DRP_LANGUAGE.translations[language]?.[key] ||
+    DRP_LANGUAGE.translations.en[key] ||
+    key
+  );
+
+}
+
+
+/* LOAD SAVED LANGUAGE */
+
+function DRP_loadLanguage() {
+
+  let savedLanguage = "en";
+
+  try {
+    savedLanguage =
+      localStorage.getItem("DRP_LANGUAGE") || "en";
+  } catch (error) {
+    savedLanguage = "en";
+  }
+
+  DRP_setLanguage(savedLanguage);
+
+}
+ /* =================================
+   DRP GLOBAL LANGUAGE SYSTEM
+   PART 4.18.3
+================================= */
+
+function DRP_applyTranslations() {
+
+  const elements = document.querySelectorAll(
+    "[data-drp]"
+  );
+
+  elements.forEach(function(element) {
+
+    const key = element.getAttribute("data-drp");
+
+    const translatedText = DRP_text(key);
+
+    if (element.hasAttribute("data-drp-placeholder")) {
+
+      element.setAttribute(
+        "placeholder",
+        translatedText
+      );
+
+    } else {
+
+      element.textContent = translatedText;
+
+    }
+
+  });
+
+}
+
+
+/* TRANSLATE NEWLY ADDED CONTENT */
+
+function DRP_watchNewContent() {
+
+  if (!document.body) return;
+
+  const observer = new MutationObserver(function() {
+
+    DRP_applyTranslations();
+
+  });
+
+  observer.observe(document.body, {
+    childList: true,
+    subtree: true
+  });
+
+}
+  /* =================================
+   DRP GLOBAL LANGUAGE SYSTEM
+   PART 4.18.4
+================================= */
+
+function DRP_createLanguageSelector() {
+
+  const selector = document.getElementById(
+    "drp-language-selector"
+  );
+
+  if (!selector) return;
+
+  selector.innerHTML = "";
+
+  const languages = [
+    { code: "en", name: "English" },
+    { code: "hi", name: "हिन्दी" },
+    { code: "ur", name: "اردو" }
+  ];
+
+  languages.forEach(function(language) {
+
+    const option = document.createElement("option");
+
+    option.value = language.code;
+    option.textContent = language.name;
+
+    selector.appendChild(option);
+
+  });
+
+  selector.value = DRP_LANGUAGE.current;
+
+  selector.addEventListener("change", function() {
+
+    DRP_setLanguage(this.value);
+
+  });
+
+}
+
+
+/* LANGUAGE SELECTOR HTML */
+
+function DRP_languageHTML() {
+
+  return `
+    <div class="drp-language-box">
+
+      <label for="drp-language-selector">
+        Language / भाषा / زبان
+      </label>
+
+      <select id="drp-language-selector">
+      </select>
+
+    </div>
+  `;
+
+}
+  /* =================================
+   DRP GLOBAL LANGUAGE SYSTEM
+   PART 4.18.5
+================================= */
+
+const DRP_LANGUAGE_CATALOG = [
+
+  // MAIN LANGUAGES
+  { code: "en", name: "English" },
+  { code: "hi", name: "हिन्दी" },
+  { code: "ur", name: "اردو" },
+
+  // INDIAN LANGUAGES
+  { code: "as", name: "অসমীয়া" },
+  { code: "bn", name: "বাংলা" },
+  { code: "brx", name: "बोडो" },
+  { code: "doi", name: "डोगरी" },
+  { code: "gu", name: "ગુજરાતી" },
+  { code: "kn", name: "ಕನ್ನಡ" },
+  { code: "ks", name: "कॉशुर" },
+  { code: "kok", name: "कोंकणी" },
+  { code: "mai", name: "मैथिली" },
+  { code: "ml", name: "മലയാളം" },
+  { code: "mni", name: "মৈতৈলোন্" },
+  { code: "mr", name: "मराठी" },
+  { code: "ne", name: "नेपाली" },
+  { code: "or", name: "ଓଡ଼ିଆ" },
+  { code: "pa", name: "ਪੰਜਾਬੀ" },
+  { code: "sa", name: "संस्कृतम्" },
+  { code: "sat", name: "संताली" },
+  { code: "sd", name: "سنڌي" },
+  { code: "ta", name: "தமிழ்" },
+  { code: "te", name: "తెలుగు" },
+
+  // OTHER INDIAN LANGUAGES
+  { code: "bho", name: "भोजपुरी" },
+  { code: "raj", name: "राजस्थानी" },
+  { code: "mwr", name: "मारवाड़ी" },
+  { code: "hne", name: "छत्तीसगढ़ी" },
+
+  // INTERNATIONAL LANGUAGES
+  { code: "ar", name: "العربية" },
+  { code: "fr", name: "Français" },
+  { code: "de", name: "Deutsch" },
+  { code: "es", name: "Español" },
+  { code: "pt", name: "Português" },
+  { code: "ru", name: "Русский" },
+  { code: "zh", name: "中文" },
+  { code: "ja", name: "日本語" },
+  { code: "ko", name: "한국어" },
+  { code: "it", name: "Italiano" },
+  { code: "tr", name: "Türkçe" },
+  { code: "fa", name: "فارسی" },
+  { code: "ps", name: "پښتو" },
+  { code: "id", name: "Bahasa Indonesia" },
+  { code: "ms", name: "Bahasa Melayu" },
+  { code: "th", name: "ไทย" },
+  { code: "vi", name: "Tiếng Việt" },
+  { code: "nl", name: "Nederlands" },
+  { code: "pl", name: "Polski" },
+  { code: "uk", name: "Українська" },
+  { code: "el", name: "Ελληνικά" },
+  { code: "he", name: "עברית" },
+  { code: "sw", name: "Kiswahili" },
+  { code: "am", name: "አማርኛ" },
+  { code: "ha", name: "Hausa" },
+  { code: "yo", name: "Yorùbá" },
+  { code: "zu", name: "isiZulu" },
+  { code: "fil", name: "Filipino" },
+  { code: "ro", name: "Română" },
+  { code: "sv", name: "Svenska" },
+  { code: "da", name: "Dansk" },
+  { code: "no", name: "Norsk" }
+
+];
+
+
+/* UPDATE SUPPORTED LANGUAGES */
+
+DRP_LANGUAGE.supported =
+  DRP_LANGUAGE_CATALOG.map(function(language) {
+    return language.code;
+  });
+  
+ /* =================================
+   DRP GLOBAL LANGUAGE SYSTEM
+   PART 4.18.6
+================================= */
+
+function DRP_buildFullLanguageSelector() {
+
+  const selector = document.getElementById(
+    "drp-language-selector"
+  );
+
+  if (!selector) return;
+
+  selector.innerHTML = "";
+
+  DRP_LANGUAGE_CATALOG.forEach(function(language) {
+
+    const option = document.createElement("option");
+
+    option.value = language.code;
+    option.textContent = language.name;
+
+    selector.appendChild(option);
+
+  });
+
+  selector.value = DRP_LANGUAGE.current;
+
+  selector.onchange = function() {
+
+    DRP_setLanguage(this.value);
+
+  };
+
+}
+
+
+/* REFRESH SELECTOR AFTER LANGUAGE CHANGE */
+
+function DRP_refreshLanguageSelector() {
+
+  const selector = document.getElementById(
+    "drp-language-selector"
+  );
+
+  if (!selector) return;
+
+  selector.value = DRP_LANGUAGE.current;
+
+}
+ /* =================================
+   DRP GLOBAL LANGUAGE SYSTEM
+   PART 4.18.7
+================================= */
+
+/* DEFAULT LAYOUT */
+
+html[dir="ltr"] {
+  direction: ltr;
+  text-align: left;
+}
+
+/* RTL LANGUAGES */
+
+html[dir="rtl"] {
+  direction: rtl;
+  text-align: right;
+}
+
+/* RTL BODY */
+
+html[dir="rtl"] body {
+  direction: rtl;
+  text-align: right;
+}
+
+/* RTL INPUTS */
+
+html[dir="rtl"] input,
+html[dir="rtl"] textarea,
+html[dir="rtl"] select {
+  direction: rtl;
+  text-align: right;
+}
+
+/* RTL BUTTONS */
+
+html[dir="rtl"] button {
+  direction: rtl;
+}
+
+/* RTL FLEX SUPPORT */
+
+html[dir="rtl"] .drp-flex {
+  flex-direction: row-reverse;
+}
+
+/* RTL NAVIGATION */
+
+html[dir="rtl"] .drp-navigation {
+  direction: rtl;
+}
+
+/* RTL LANGUAGE BOX */
+
+html[dir="rtl"] .drp-language-box {
+  text-align: right;
+}
+
+/* TEXT DIRECTION CONTROL */
+
+.drp-auto-text {
+  unicode-bidi: plaintext;
+}
+  /* =====================================================
+   DRP GLOBAL LANGUAGE SYSTEM
+   PART 4.18.9
+   TRANSLATION MANAGEMENT SYSTEM
+===================================================== */
+
+
+/* 1. TRANSLATION PACKS */
+
+const DRP_TRANSLATION_PACKS = {
+
+  en: {
+
+    home: "Home",
+    login: "Login",
+    signup: "Sign Up",
+    logout: "Logout",
+    profile: "Profile",
+    settings: "Settings",
+    search: "Search",
+    notifications: "Notifications",
+    messages: "Messages",
+    friends: "Friends",
+    followers: "Followers",
+    following: "Following",
+
+    post: "Post",
+    comment: "Comment",
+    share: "Share",
+    like: "Like",
+    save: "Save",
+    edit: "Edit",
+    delete: "Delete",
+    report: "Report",
+    block: "Block",
+    follow: "Follow",
+    unfollow: "Unfollow",
+
+    username: "Username",
+    email: "Email Address",
+    password: "Password",
+    confirmPassword: "Confirm Password",
+    phone: "Phone Number",
+    fullName: "Full Name",
+
+    uploadPhoto: "Upload Photo",
+    uploadVideo: "Upload Video",
+    createPost: "Create Post",
+    writeComment: "Write a Comment",
+    writeMessage: "Write a Message",
+
+    account: "Account",
+    privacy: "Privacy",
+    security: "Security",
+    help: "Help",
+    support: "Support",
+    about: "About DRP",
+
+    buy: "Buy",
+    sell: "Sell",
+    jobs: "Jobs",
+    marketplace: "Marketplace",
+    property: "Property",
+    payment: "Payment",
+
+    welcome: "Welcome to DRP",
+    loading: "Loading...",
+    success: "Success",
+    error: "Error",
+    retry: "Try Again",
+    cancel: "Cancel",
+    submit: "Submit",
+    close: "Close",
+    back: "Back",
+    next: "Next",
+    continue: "Continue"
+
+  },
+
+
+  hi: {
+
+    home: "होम",
+    login: "लॉगिन",
+    signup: "साइन अप",
+    logout: "लॉग आउट",
+    profile: "प्रोफाइल",
+    settings: "सेटिंग्स",
+    search: "खोजें",
+    notifications: "सूचनाएँ",
+    messages: "संदेश",
+    friends: "दोस्त",
+    followers: "फॉलोअर्स",
+    following: "फॉलोइंग",
+
+    post: "पोस्ट",
+    comment: "कमेंट",
+    share: "शेयर",
+    like: "पसंद करें",
+    save: "सेव करें",
+    edit: "बदलें",
+    delete: "डिलीट करें",
+    report: "रिपोर्ट करें",
+    block: "ब्लॉक करें",
+    follow: "फॉलो करें",
+    unfollow: "अनफॉलो करें",
+
+    username: "यूजरनेम",
+    email: "ईमेल पता",
+    password: "पासवर्ड",
+    confirmPassword: "पासवर्ड की पुष्टि करें",
+    phone: "फोन नंबर",
+    fullName: "पूरा नाम",
+
+    uploadPhoto: "फोटो अपलोड करें",
+    uploadVideo: "वीडियो अपलोड करें",
+    createPost: "पोस्ट बनाएँ",
+    writeComment: "कमेंट लिखें",
+    writeMessage: "मैसेज लिखें",
+
+    account: "अकाउंट",
+    privacy: "प्राइवेसी",
+    security: "सुरक्षा",
+    help: "मदद",
+    support: "सहायता",
+    about: "DRP के बारे में",
+
+    buy: "खरीदें",
+    sell: "बेचें",
+    jobs: "नौकरियाँ",
+    marketplace: "मार्केटप्लेस",
+    property: "प्रॉपर्टी",
+    payment: "भुगतान",
+
+    welcome: "DRP में आपका स्वागत है",
+    loading: "लोड हो रहा है...",
+    success: "सफलता",
+    error: "त्रुटि",
+    retry: "दोबारा कोशिश करें",
+    cancel: "रद्द करें",
+    submit: "जमा करें",
+    close: "बंद करें",
+    back: "पीछे",
+    next: "आगे",
+    continue: "जारी रखें"
+
+  },
+
+
+  ur: {
+
+    home: "ہوم",
+    login: "لاگ ان",
+    signup: "سائن اپ",
+    logout: "لاگ آؤٹ",
+    profile: "پروفائل",
+    settings: "ترتیبات",
+    search: "تلاش",
+    notifications: "اطلاعات",
+    messages: "پیغامات",
+    friends: "دوست",
+    followers: "فالورز",
+    following: "فالوونگ",
+
+    post: "پوسٹ",
+    comment: "تبصرہ",
+    share: "شیئر",
+    like: "پسند کریں",
+    save: "محفوظ کریں",
+    edit: "ترمیم کریں",
+    delete: "حذف کریں",
+    report: "رپورٹ کریں",
+    block: "بلاک کریں",
+    follow: "فالو کریں",
+    unfollow: "ان فالو کریں",
+
+    username: "صارف نام",
+    email: "ای میل",
+    password: "پاس ورڈ",
+    confirmPassword: "پاس ورڈ کی تصدیق",
+    phone: "فون نمبر",
+    fullName: "پورا نام",
+
+    uploadPhoto: "تصویر اپ لوڈ کریں",
+    uploadVideo: "ویڈیو اپ لوڈ کریں",
+    createPost: "پوسٹ بنائیں",
+    writeComment: "تبصرہ لکھیں",
+    writeMessage: "پیغام لکھیں",
+
+    account: "اکاؤنٹ",
+    privacy: "رازداری",
+    security: "سیکیورٹی",
+    help: "مدد",
+    support: "معاونت",
+    about: "DRP کے بارے میں",
+
+    buy: "خریدیں",
+    sell: "فروخت کریں",
+    jobs: "ملازمتیں",
+    marketplace: "مارکیٹ پلیس",
+    property: "جائیداد",
+    payment: "ادائیگی",
+
+    welcome: "DRP میں خوش آمدید",
+    loading: "لوڈ ہو رہا ہے...",
+    success: "کامیابی",
+    error: "خرابی",
+    retry: "دوبارہ کوشش کریں",
+    cancel: "منسوخ کریں",
+    submit: "جمع کریں",
+    close: "بند کریں",
+    back: "واپس",
+    next: "اگلا",
+    continue: "جاری رکھیں"
+
+  }
+
+};
+
+
+/* 2. REGISTER TRANSLATION PACKS */
+
+function DRP_registerTranslations() {
+
+  Object.keys(DRP_TRANSLATION_PACKS).forEach(
+    function(language) {
+
+      if (!DRP_LANGUAGE.translations[language]) {
+        DRP_LANGUAGE.translations[language] = {};
+      }
+
+      Object.assign(
+        DRP_LANGUAGE.translations[language],
+        DRP_TRANSLATION_PACKS[language]
+      );
+
+    }
+  );
+
+}
+
+
+/* 3. ADD NEW TRANSLATION */
+
+function DRP_addTranslation(language, key, value) {
+
+  if (!DRP_LANGUAGE.supported.includes(language)) {
+    return false;
+  }
+
+  if (!DRP_LANGUAGE.translations[language]) {
+    DRP_LANGUAGE.translations[language] = {};
+  }
+
+  DRP_LANGUAGE.translations[language][key] = value;
+
+  return true;
+
+}
+
+
+/* 4. GET TRANSLATED TEXT */
+
+function DRP_text(key) {
+
+  const currentLanguage = DRP_LANGUAGE.current;
+
+  const currentTranslations =
+    DRP_LANGUAGE.translations[currentLanguage] || {};
+
+  const englishTranslations =
+    DRP_LANGUAGE.translations.en || {};
+
+  return (
+    currentTranslations[key] ??
+    englishTranslations[key] ??
+    key
+  );
+
+}
+
+
+/* 5. APPLY TRANSLATIONS TO PAGE */
+
+function DRP_applyTranslations() {
+
+  const elements = document.querySelectorAll(
+    "[data-drp]"
+  );
+
+  elements.forEach(function(element) {
+
+    const key = element.getAttribute("data-drp");
+
+    const translatedText = DRP_text(key);
+
+    if (
+      element.hasAttribute("data-drp-placeholder")
+    ) {
+
+      if (element.placeholder !== translatedText) {
+        element.placeholder = translatedText;
+      }
+
+    } else {
+
+      if (element.textContent !== translatedText) {
+        element.textContent = translatedText;
+      }
+
+    }
+
+  });
+
+}
+
+
+/* 6. UPDATE PAGE LANGUAGE */
+
+function DRP_updatePageLanguage(language) {
+
+  if (!DRP_LANGUAGE.supported.includes(language)) {
+    return false;
+  }
+
+  DRP_LANGUAGE.current = language;
+
+  document.documentElement.lang = language;
+
+  document.documentElement.dir =
+    DRP_RTL_LANGUAGES.includes(language)
+      ? "rtl"
+      : "ltr";
+
+  DRP_applyTranslations();
+
+  return true;
+
+}
+
+
+/* 7. GET TRANSLATION STATUS */
+
+function DRP_getTranslationStatus() {
+
+  const language = DRP_LANGUAGE.current;
+
+  const translations =
+    DRP_LANGUAGE.translations[language] || {};
+
+  return {
+
+    language: language,
+
+    totalTranslatedWords:
+      Object.keys(translations).length,
+
+    direction:
+      DRP_RTL_LANGUAGES.includes(language)
+        ? "rtl"
+        : "ltr"
+
+  };
+
+}
+
+
+/* 8. INITIALIZE TRANSLATION DATABASE */
+
+DRP_registerTranslations();
+
+
+/* =====================================================
+   END PART 4.18.9
+===================================================== */
+  /* =====================================================
+   DRP GLOBAL LANGUAGE SYSTEM
+   PART 4.18.10
+   LANGUAGE SETTINGS & USER PREFERENCES
+===================================================== */
+
+
+/* 1. LANGUAGE SETTINGS CONFIGURATION */
+
+const DRP_LANGUAGE_SETTINGS = {
+
+  defaultLanguage: "en",
+
+  allowAutoDetection: true,
+
+  rememberLanguage: true,
+
+  allowRTL: true,
+
+  showLanguageSearch: true,
+
+  showNativeLanguageNames: true
+
+};
+
+
+/* 2. GET LANGUAGE NAME */
+
+function DRP_getLanguageName(code) {
+
+  const language = DRP_LANGUAGE_CATALOG.find(
+    function(item) {
+      return item.code === code;
+    }
+  );
+
+  return language ? language.name : "English";
+
+}
+
+
+/* 3. SEARCH LANGUAGES */
+
+function DRP_searchLanguages(searchText) {
+
+  const query = String(searchText || "")
+    .trim()
+    .toLowerCase();
+
+  if (!query) {
+    return DRP_LANGUAGE_CATALOG;
+  }
+
+  return DRP_LANGUAGE_CATALOG.filter(
+    function(language) {
+
+      return (
+        language.name.toLowerCase().includes(query) ||
+        language.code.toLowerCase().includes(query)
+      );
+
+    }
+  );
+
+}
+
+
+/* 4. SAVE USER LANGUAGE PREFERENCE */
+
+function DRP_saveUserLanguage(userId, language) {
+
+  if (!DRP_LANGUAGE.supported.includes(language)) {
+    return false;
+  }
+
+  if (!userId) {
+
+    return DRP_applyLanguage(language);
+
+  }
+
+  const preference = {
+
+    userId: String(userId),
+
+    language: language,
+
+    updatedAt: new Date().toISOString()
+
+  };
+
+  try {
+
+    localStorage.setItem(
+      "DRP_USER_LANGUAGE_" + userId,
+      JSON.stringify(preference)
+    );
+
+  } catch (error) {
+
+    console.warn("Unable to save language preference");
+
+    return false;
+
+  }
+
+  return DRP_applyLanguage(language);
+
+}
+
+
+/* 5. LOAD USER LANGUAGE PREFERENCE */
+
+function DRP_loadUserLanguage(userId) {
+
+  if (!userId) {
+    return DRP_autoDetectLanguage();
+  }
+
+  try {
+
+    const saved = localStorage.getItem(
+      "DRP_USER_LANGUAGE_" + userId
+    );
+
+    if (saved) {
+
+      const preference = JSON.parse(saved);
+
+      if (
+        preference.userId === String(userId) &&
+        DRP_LANGUAGE.supported.includes(
+          preference.language
+        )
+      ) {
+
+        return preference.language;
+
+      }
+
+    }
+
+  } catch (error) {
+
+    console.warn("Unable to load user language");
+
+  }
+
+  return DRP_autoDetectLanguage();
+
+}
+
+
+/* 6. CHANGE USER LANGUAGE */
+
+function DRP_changeUserLanguage(userId, language) {
+
+  return DRP_saveUserLanguage(userId, language);
+
+}
+
+
+/* 7. CREATE LANGUAGE SETTINGS PANEL */
+
+function DRP_createLanguageSettingsHTML() {
+
+  return `
+    <section class="drp-language-settings">
+
+      <h2 data-drp="language">
+        Language
+      </h2>
+
+      <input
+        type="search"
+        id="drp-language-search"
+        placeholder="Search language..."
+        autocomplete="off"
+      >
+
+      <select
+        id="drp-user-language"
+        aria-label="Choose language"
+      >
+      </select>
+
+      <p id="drp-language-status" aria-live="polite">
+      </p>
+
+      <button
+        type="button"
+        id="drp-save-language"
+      >
+        Save Language
+      </button>
+
+    </section>
+  `;
+
+}
+
+
+/* 8. POPULATE LANGUAGE SETTINGS */
+
+function DRP_populateUserLanguages(searchText) {
+
+  const selector = document.getElementById(
+    "drp-user-language"
+  );
+
+  if (!selector) return;
+
+  const languages = DRP_searchLanguages(searchText);
+
+  selector.innerHTML = "";
+
+  languages.forEach(function(language) {
+
+    const option = document.createElement("option");
+
+    option.value = language.code;
+    option.textContent = language.name;
+
+    selector.appendChild(option);
+
+  });
+
+  selector.value = DRP_LANGUAGE.current;
+
+}
+
+
+/* 9. CONNECT LANGUAGE SETTINGS */
+
+function DRP_connectLanguageSettings(userId) {
+
+  const selector = document.getElementById(
+    "drp-user-language"
+  );
+
+  const search = document.getElementById(
+    "drp-language-search"
+  );
+
+  const saveButton = document.getElementById(
+    "drp-save-language"
+  );
+
+  const status = document.getElementById(
+    "drp-language-status"
+  );
+
+  if (!selector || !saveButton) return;
+
+  const selectedLanguage =
+    DRP_loadUserLanguage(userId);
+
+  DRP_applyLanguage(selectedLanguage);
+
+  DRP_populateUserLanguages("");
+
+  selector.value = selectedLanguage;
+
+  if (search) {
+
+    search.addEventListener("input", function() {
+
+      DRP_populateUserLanguages(this.value);
+
+    });
+
+  }
+
+  saveButton.addEventListener("click", function() {
+
+    const language = selector.value;
+
+    const saved = DRP_changeUserLanguage(
+      userId,
+      language
+    );
+
+    if (status) {
+
+      status.textContent = saved
+        ? "Language preference updated."
+        : "Unable to save language.";
+
+    }
+
+  });
+
+}
+
+
+/* 10. LANGUAGE SETTINGS STATUS */
+
+function DRP_getUserLanguageSettings(userId) {
+
+  const language = userId
+    ? DRP_loadUserLanguage(userId)
+    : DRP_LANGUAGE.current;
+
+  return {
+
+    language: language,
+
+    languageName: DRP_getLanguageName(language),
+
+    direction:
+      DRP_RTL_LANGUAGES.includes(language)
+        ? "rtl"
+        : "ltr",
+
+    availableLanguages:
+      DRP_LANGUAGE_CATALOG.length
+
+  };
+
+}
+
+
+/* =====================================================
+   END PART 4.18.10
+===================================================== */
 </body>
 </html>
